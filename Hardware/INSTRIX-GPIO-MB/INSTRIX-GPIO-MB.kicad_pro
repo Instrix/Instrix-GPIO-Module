@@ -637,6 +637,24 @@
         "TX_N",
         "RX_P",
         "RX_N"
+      ],
+      "I2C": [
+        "SDA",
+        "SCL"
+      ],
+      "JTAG": [
+        "SWDIO",
+        "SWCLK"
+      ],
+      "SPI": [
+        "MISO",
+        "MOSI",
+        "SCK",
+        "~{CS}"
+      ],
+      "UART": [
+        "TX",
+        "RX"
       ]
     },
     "connection_grid_size": 50.0,
@@ -715,6 +733,14 @@
     [
       "0ca4d162-9678-4e40-b07f-92c54649ac48",
       "MCU"
+    ],
+    [
+      "ea063928-bca3-4b0e-8b8e-34815b06934a",
+      "MCU Power"
+    ],
+    [
+      "a5ae0be9-43fb-499a-bec0-4c7b4053f683",
+      "MCU System"
     ]
   ],
   "text_variables": {},
