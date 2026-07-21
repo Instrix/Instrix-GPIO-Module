@@ -714,7 +714,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "#PWR1-9,#PWR49-50,U1,MH2-4,H1,J1",
+    "used_designators": "SW1-2,R1-61,D1-96,C17-70,Y1-2,FB1,#PWR1-214,Q1-3,U1-21,MH2-4,H1,J1",
     "variants": []
   },
   "sheets": [
@@ -741,6 +741,46 @@
     [
       "a5ae0be9-43fb-499a-bec0-4c7b4053f683",
       "MCU System"
+    ],
+    [
+      "db18cbe9-8348-4edc-86c6-f99a72475548",
+      "GPIO Banks 0 & 1 - Outputs"
+    ],
+    [
+      "691396ee-8ea0-474e-996c-4bca0a2a34dc",
+      "Output Protection BK0"
+    ],
+    [
+      "9e02bc1d-962b-42cb-906e-b871ee6f894a",
+      "Output Protection BK1"
+    ],
+    [
+      "e8000d1e-5840-4c68-a32a-b39d362aba3c",
+      "Bank Voltage Selector BK0"
+    ],
+    [
+      "9f304208-a317-49f4-8a08-1db62b3ec0e0",
+      "Bank Voltage Selector BK1"
+    ],
+    [
+      "6a313ce0-6dca-4619-96b3-f1b8c183c666",
+      "GPIO Banks 2 & 3 - Inputs"
+    ],
+    [
+      "e74c766a-c64d-4b17-b966-074cbf801a1c",
+      "Bank Voltage Selector BK2"
+    ],
+    [
+      "724fa0bc-8e12-4763-ac61-527932c783b2",
+      "Bank Voltage Selector BK3"
+    ],
+    [
+      "a6da8b84-5065-40cb-9f42-e6ba7ae40a9d",
+      "Input Protection BK2"
+    ],
+    [
+      "ecb26439-004a-4e64-8112-cacb09d26274",
+      "Input Protection BK3"
     ]
   ],
   "text_variables": {},

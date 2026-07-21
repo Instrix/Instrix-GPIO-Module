@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Instrix_Switch_tactile") (type "KiCad") (uri "/home/amrm/KICAD/Instrix-KiCAD-Footprints/Instrix_Switch_tactile.pretty") (options "") (descr ""))
+)
