@@ -714,7 +714,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "SW1-2,R1-61,D1-96,C17-70,Y1-2,FB1,#PWR1-214,Q1-3,U1-21,MH2-4,H1,J1",
+    "used_designators": "SW1-2,R1-143,D1-120,C17-80,Y1-2,FB1,#PWR1-270,Q1-48,U1-29,MH2-4,H1,J1",
     "variants": []
   },
   "sheets": [
@@ -781,6 +781,22 @@
     [
       "ecb26439-004a-4e64-8112-cacb09d26274",
       "Input Protection BK3"
+    ],
+    [
+      "6e379cfd-66a5-4afd-a368-c70887c7748b",
+      "Input Line Drivers BK2"
+    ],
+    [
+      "4d8bd8fa-4125-4939-a2d4-9b3df4a0a800",
+      "Line Driver Expanders"
+    ],
+    [
+      "8e9871b5-97a3-45b4-afbb-494470c798b1",
+      "Input Line Drivers BK3"
+    ],
+    [
+      "4d8bd8fa-4125-4939-a2d4-9b3df4a0a800",
+      "Line Driver Expanders"
     ]
   ],
   "text_variables": {},
