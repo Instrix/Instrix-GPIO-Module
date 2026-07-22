@@ -613,6 +613,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:VBUS"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VBUS"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VBUS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text_box "TPS22950CDDCR notes:\n- ILIM = 1.18 × (RILIM)^−1.072 -> 7.5 kΩ for about 150 mA\n- 1uF recommended for Cin\n- 100nF recommended for Cout"
 		(exclude_from_sim no)
@@ -647,10 +786,40 @@
 		(uuid "65989546-2918-4d2a-8093-bd136fa68776")
 	)
 	(junction
+		(at 121.92 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7dd1beff-3d2e-4a8f-aec1-392ac2c71c7d")
+	)
+	(junction
+		(at 121.92 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "abad103d-a10f-4574-83aa-f1abadb691db")
+	)
+	(junction
+		(at 186.69 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac99c0cc-3b94-4ac1-8882-158e146a0a51")
+	)
+	(junction
+		(at 121.92 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4124ae2-cbc2-4baf-a4d0-3d99d32b1076")
+	)
+	(junction
 		(at 156.21 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c479763f-a345-4327-9abe-31acfbcb5476")
+	)
+	(junction
+		(at 186.69 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb4df595-89c8-478f-95e9-3492b7958745")
 	)
 	(junction
 		(at 166.37 92.71)
@@ -675,6 +844,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f59cec73-d0a9-447f-881c-43a27ef2895c")
+	)
+	(junction
+		(at 187.96 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb458dbe-54b8-49c4-9885-ea3cfcba4faf")
 	)
 	(junction
 		(at 156.21 92.71)
@@ -794,6 +969,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 132.08) (xy 186.69 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a0a59d7-221d-432f-a56e-8d280994d28a")
+	)
+	(wire
+		(pts
 			(xy 156.21 109.22) (xy 156.21 110.49)
 		)
 		(stroke
@@ -844,7 +1029,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 130.81) (xy 132.08 130.81)
+			(xy 120.65 130.81) (xy 121.92 130.81)
 		)
 		(stroke
 			(width 0)
@@ -884,6 +1069,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 90.17) (xy 186.69 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53b996f0-ffe9-4376-8b3e-ab38dc276113")
+	)
+	(wire
+		(pts
 			(xy 156.21 57.15) (xy 156.21 66.04)
 		)
 		(stroke
@@ -901,6 +1096,36 @@
 			(type default)
 		)
 		(uuid "563c1cf7-4088-44ad-8c41-446d5c10ba0e")
+	)
+	(wire
+		(pts
+			(xy 121.92 66.04) (xy 121.92 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d06beac-ee91-46cb-abb8-b752ea533d81")
+	)
+	(wire
+		(pts
+			(xy 186.69 133.35) (xy 194.31 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6066b085-66dd-40d7-8fbb-05aeba82b386")
+	)
+	(wire
+		(pts
+			(xy 187.96 60.96) (xy 187.96 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65e51091-fafd-4f75-8521-1d18b8a29419")
 	)
 	(wire
 		(pts
@@ -954,6 +1179,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 95.25) (xy 121.92 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82558948-e2eb-4e8f-9e68-7fb49dd74f0a")
+	)
+	(wire
+		(pts
 			(xy 101.6 101.6) (xy 101.6 102.87)
 		)
 		(stroke
@@ -961,6 +1196,26 @@
 			(type default)
 		)
 		(uuid "8360e158-aa55-463e-8ff3-2ba5d464da18")
+	)
+	(wire
+		(pts
+			(xy 121.92 59.69) (xy 132.08 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e537eab-0f83-4108-8db1-1c3a236ec665")
+	)
+	(wire
+		(pts
+			(xy 121.92 101.6) (xy 121.92 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f94099c-b486-400f-8b26-98502f52360d")
 	)
 	(wire
 		(pts
@@ -994,6 +1249,26 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 137.16) (xy 121.92 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aed61551-6bde-4287-9baa-bae8c5241647")
+	)
+	(wire
+		(pts
+			(xy 121.92 95.25) (xy 132.08 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b156ae6d-8327-4b3d-b75e-79a1e4a419ec")
+	)
+	(wire
+		(pts
 			(xy 166.37 92.71) (xy 166.37 128.27)
 		)
 		(stroke
@@ -1014,7 +1289,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 59.69) (xy 132.08 59.69)
+			(xy 120.65 59.69) (xy 121.92 59.69)
 		)
 		(stroke
 			(width 0)
@@ -1034,6 +1309,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 130.81) (xy 132.08 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6373e19-0e68-4b19-8a00-626bb541395b")
+	)
+	(wire
+		(pts
 			(xy 101.6 92.71) (xy 132.08 92.71)
 		)
 		(stroke
@@ -1044,7 +1329,17 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 95.25) (xy 132.08 95.25)
+			(xy 186.69 96.52) (xy 186.69 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ced23c4a-f903-48e3-9cda-6f37c2fbbde4")
+	)
+	(wire
+		(pts
+			(xy 120.65 95.25) (xy 121.92 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1064,7 +1359,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 133.35) (xy 194.31 133.35)
+			(xy 152.4 133.35) (xy 186.69 133.35)
 		)
 		(stroke
 			(width 0)
@@ -1104,6 +1399,36 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 54.61) (xy 187.96 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5a92062-40b9-48d8-b2b0-30270033a020")
+	)
+	(wire
+		(pts
+			(xy 121.92 59.69) (xy 121.92 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e843ca8c-5843-4fa2-8e93-5435a6cdb9a2")
+	)
+	(wire
+		(pts
+			(xy 121.92 130.81) (xy 121.92 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edcb19d1-7b88-4247-b6a8-9ddef448ca8c")
+	)
+	(wire
+		(pts
 			(xy 130.81 62.23) (xy 132.08 62.23)
 		)
 		(stroke
@@ -1111,6 +1436,16 @@
 			(type default)
 		)
 		(uuid "f5099345-e0a6-4be7-880d-bf989ef355a7")
+	)
+	(wire
+		(pts
+			(xy 186.69 125.73) (xy 186.69 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa26d833-56a7-4fa1-a717-278ad784ffda")
 	)
 	(wire
 		(pts
@@ -1273,6 +1608,96 @@
 		(uuid "facb691a-bfef-45fd-bc78-71ddb05e3be3")
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 121.92 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "01402f47-0775-4b01-ba1c-8b871287b6b0")
+		(property "Reference" "#PWR0279"
+			(at 121.92 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.92 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.92 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7750cc1e-f048-44e9-9016-0cbf9c85686d")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/724fa0bc-8e12-4763-ac61-527932c783b2"
+					(reference "#PWR0282")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/e74c766a-c64d-4b17-b966-074cbf801a1c"
+					(reference "#PWR0281")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9f304208-a317-49f4-8a08-1db62b3ec0e0"
+					(reference "#PWR0280")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
+					(reference "#PWR0279")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 156.21 69.85 0)
 		(unit 1)
@@ -1381,6 +1806,190 @@
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
 					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 187.96 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a23bba6-6ef9-456a-b3bf-04b6d3596666")
+		(property "Reference" "#PWR0291"
+			(at 187.96 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC3V3"
+			(at 187.96 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 187.96 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e18cffc-f3a8-4a91-9b61-77a0e2699042")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/724fa0bc-8e12-4763-ac61-527932c783b2"
+					(reference "#PWR0294")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/e74c766a-c64d-4b17-b966-074cbf801a1c"
+					(reference "#PWR0293")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9f304208-a317-49f4-8a08-1db62b3ec0e0"
+					(reference "#PWR0292")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
+					(reference "#PWR0291")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 121.92 99.06 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "14908bf7-c4c6-4c17-8177-3d85dedf7366")
+		(property "Reference" "R144"
+			(at 119.38 97.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 119.38 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 121.92 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 121.92 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ec1c5309-b437-42d8-9d9c-e8561d65fd55")
+		)
+		(pin "1"
+			(uuid "e0c5c9d9-a7b6-435f-87ee-03dd95f90eac")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/724fa0bc-8e12-4763-ac61-527932c783b2"
+					(reference "R147")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/e74c766a-c64d-4b17-b966-074cbf801a1c"
+					(reference "R146")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9f304208-a317-49f4-8a08-1db62b3ec0e0"
+					(reference "R145")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
+					(reference "R144")
 					(unit 1)
 				)
 			)
@@ -1789,6 +2398,100 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 186.69 129.54 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2bb0925a-a443-4d70-a38f-c428feac4d36")
+		(property "Reference" "R156"
+			(at 184.15 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 184.15 130.8099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 186.69 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 186.69 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f24f20a0-dc67-4680-bde5-b5b9bb76867f")
+		)
+		(pin "1"
+			(uuid "6e6e3cd7-3b10-4d98-936e-2a03788a50ab")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/724fa0bc-8e12-4763-ac61-527932c783b2"
+					(reference "R159")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/e74c766a-c64d-4b17-b966-074cbf801a1c"
+					(reference "R158")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9f304208-a317-49f4-8a08-1db62b3ec0e0"
+					(reference "R157")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
+					(reference "R156")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 156.21 110.49 0)
 		(unit 1)
@@ -2108,6 +2811,100 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 186.69 93.98 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47500868-557a-4c4b-8633-4682b6117e97")
+		(property "Reference" "R160"
+			(at 184.15 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 184.15 95.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 186.69 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 186.69 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "22693322-6c81-4cab-86a2-f748db31b81d")
+		)
+		(pin "1"
+			(uuid "26c9fc4d-619e-4554-b4d1-eb031c4656af")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/724fa0bc-8e12-4763-ac61-527932c783b2"
+					(reference "R163")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/e74c766a-c64d-4b17-b966-074cbf801a1c"
+					(reference "R162")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9f304208-a317-49f4-8a08-1db62b3ec0e0"
+					(reference "R161")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
+					(reference "R160")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 156.21 74.93 0)
 		(unit 1)
@@ -2192,6 +2989,190 @@
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
 					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 121.92 63.5 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b2a3089-3b75-4868-a41f-ac13e1cf2499")
+		(property "Reference" "R148"
+			(at 119.38 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 119.38 64.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 121.92 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 121.92 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "aa431218-74e0-48b8-9d63-533a9d237ba6")
+		)
+		(pin "1"
+			(uuid "a0304ca8-76ab-425f-a441-a00e78c38b82")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/724fa0bc-8e12-4763-ac61-527932c783b2"
+					(reference "R151")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/e74c766a-c64d-4b17-b966-074cbf801a1c"
+					(reference "R150")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9f304208-a317-49f4-8a08-1db62b3ec0e0"
+					(reference "R149")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
+					(reference "R148")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4b7c5bec-c755-4346-9749-9d439ae5df45")
+		(property "Reference" "#PWR0275"
+			(at 121.92 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.92 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.92 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae0de571-fe0c-4aae-94f5-4c5a5fc9ac84")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/724fa0bc-8e12-4763-ac61-527932c783b2"
+					(reference "#PWR0278")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/e74c766a-c64d-4b17-b966-074cbf801a1c"
+					(reference "#PWR0277")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9f304208-a317-49f4-8a08-1db62b3ec0e0"
+					(reference "#PWR0276")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
+					(reference "#PWR0275")
 					(unit 1)
 				)
 			)
@@ -2372,6 +3353,100 @@
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
 					(reference "#PWR097")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 187.96 58.42 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "638fcc78-f83f-4f46-bcf2-f09bc5a969b1")
+		(property "Reference" "R164"
+			(at 185.42 57.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 185.42 59.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 187.96 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 187.96 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "29b055a8-f8f3-48d0-a4a8-49a788290a74")
+		)
+		(pin "1"
+			(uuid "c47ad3fd-6c5b-4e46-b53e-7a413f6deca6")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/724fa0bc-8e12-4763-ac61-527932c783b2"
+					(reference "R167")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/e74c766a-c64d-4b17-b966-074cbf801a1c"
+					(reference "R166")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9f304208-a317-49f4-8a08-1db62b3ec0e0"
+					(reference "R165")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
+					(reference "R164")
 					(unit 1)
 				)
 			)
@@ -2871,6 +3946,190 @@
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
 					(reference "#PWR0106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 121.92 134.62 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ae7a084-3724-472a-a45b-82f8788554c2")
+		(property "Reference" "R152"
+			(at 119.38 133.3499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 119.38 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 121.92 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 121.92 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cb4431c1-8f2a-4ccd-809c-245844b1b8a1")
+		)
+		(pin "1"
+			(uuid "8548cb9f-0123-40cf-8bb4-dc551dc341cf")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/724fa0bc-8e12-4763-ac61-527932c783b2"
+					(reference "R155")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/e74c766a-c64d-4b17-b966-074cbf801a1c"
+					(reference "R154")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9f304208-a317-49f4-8a08-1db62b3ec0e0"
+					(reference "R153")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
+					(reference "R152")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a4178ac0-ead8-4825-b16d-4a9de558e324")
+		(property "Reference" "#PWR0271"
+			(at 121.92 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.92 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 121.92 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97243782-5186-4fd4-9105-f5f2b48d5c44")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/724fa0bc-8e12-4763-ac61-527932c783b2"
+					(reference "#PWR0274")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/e74c766a-c64d-4b17-b966-074cbf801a1c"
+					(reference "#PWR0273")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9f304208-a317-49f4-8a08-1db62b3ec0e0"
+					(reference "#PWR0272")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
+					(reference "#PWR0271")
 					(unit 1)
 				)
 			)
@@ -3598,6 +4857,186 @@
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
 					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 186.69 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f190cef8-651a-43fb-8b03-ce9d24b72e4e")
+		(property "Reference" "#PWR0283"
+			(at 186.69 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC3V3"
+			(at 186.69 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 186.69 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1ca7157-75a7-4b35-993c-5a1aa0b299f8")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/724fa0bc-8e12-4763-ac61-527932c783b2"
+					(reference "#PWR0286")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/e74c766a-c64d-4b17-b966-074cbf801a1c"
+					(reference "#PWR0285")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9f304208-a317-49f4-8a08-1db62b3ec0e0"
+					(reference "#PWR0284")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
+					(reference "#PWR0283")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 186.69 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f76a281c-6ffc-40aa-bff0-743a3a89cb69")
+		(property "Reference" "#PWR0287"
+			(at 186.69 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC3V3"
+			(at 186.69 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 186.69 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf4d2fea-0312-46b5-a7ed-95a4401216da")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/724fa0bc-8e12-4763-ac61-527932c783b2"
+					(reference "#PWR0290")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/6a313ce0-6dca-4619-96b3-f1b8c183c666/e74c766a-c64d-4b17-b966-074cbf801a1c"
+					(reference "#PWR0289")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9f304208-a317-49f4-8a08-1db62b3ec0e0"
+					(reference "#PWR0288")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/e8000d1e-5840-4c68-a32a-b39d362aba3c"
+					(reference "#PWR0287")
 					(unit 1)
 				)
 			)

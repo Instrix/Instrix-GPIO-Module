@@ -3443,6 +3443,18 @@
 		)
 		(uuid "f60ceb37-d787-431b-8867-47f2ae67e3f1")
 	)
+	(rectangle
+		(start 19.05 17.78)
+		(end 97.79 54.61)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "faa0f092-0f51-4fa8-97a0-086d88aecdd0")
+	)
 	(text "XTAL"
 		(exclude_from_sim no)
 		(at 123.19 76.2 0)
@@ -3455,6 +3467,19 @@
 			(justify left)
 		)
 		(uuid "496d6238-93e0-4cb2-9fec-a3f2d1167225")
+	)
+	(text "Sheet Ports"
+		(exclude_from_sim no)
+		(at 23.114 22.098 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "68f8a1af-3907-4581-a6f5-d7bc2f8aa5bd")
 	)
 	(text "uC System"
 		(exclude_from_sim no)
@@ -3623,6 +3648,16 @@
 			(type default)
 		)
 		(uuid "34980cf7-0c5b-443d-9c91-4d9755f9e61a")
+	)
+	(wire
+		(pts
+			(xy 35.56 27.94) (xy 25.4 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39fab408-6702-462d-9182-9c03c7a7d65c")
 	)
 	(wire
 		(pts
@@ -3954,6 +3989,16 @@
 		)
 		(uuid "25df1cf3-039e-4561-be32-136b6b266275")
 	)
+	(label "~{RST}"
+		(at 25.4 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4e6a382e-c78c-4ec1-b99c-ba52dd68bed2")
+	)
 	(label "BOOT0"
 		(at 233.68 100.33 180)
 		(effects
@@ -4003,6 +4048,17 @@
 			(justify right bottom)
 		)
 		(uuid "f97b460b-ce96-48e5-bd19-3d199a15fe54")
+	)
+	(hierarchical_label "~{RST}"
+		(shape input)
+		(at 35.56 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cd363d31-8398-49ad-b241-60bed0ff68e8")
 	)
 	(symbol
 		(lib_id "power:GND")

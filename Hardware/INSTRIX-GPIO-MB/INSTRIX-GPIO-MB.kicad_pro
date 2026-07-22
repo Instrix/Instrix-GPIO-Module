@@ -714,7 +714,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "SW1-2,R1-143,D1-120,C17-80,Y1-2,FB1,#PWR1-270,Q1-48,U1-29,MH2-4,H1,J1",
+    "used_designators": "J1-6,H1,MH2-4,Q1-50,L1,FB1,T1,#PWR1-302,Y1-2,C1-2,C17-82,U1-29,D1-120,R1-167,SW1-2",
     "variants": []
   },
   "sheets": [
@@ -727,8 +727,8 @@
       "Backpanel"
     ],
     [
-      "24ba63a4-9ce3-4e64-ae54-5cddf66b4e71",
-      "Ethernet PHY"
+      "611c7645-8bb5-4f7b-87bf-f7375e10a415",
+      "Power"
     ],
     [
       "0ca4d162-9678-4e40-b07f-92c54649ac48",
@@ -797,6 +797,10 @@
     [
       "4d8bd8fa-4125-4939-a2d4-9b3df4a0a800",
       "Line Driver Expanders"
+    ],
+    [
+      "b827d6b8-30ba-4901-a10c-b65a483e2025",
+      "Front Panel Interface"
     ]
   ],
   "text_variables": {},

@@ -1372,15 +1372,6 @@
 		(uuid "e25eadd6-d8ed-4f9a-9d61-53d252e73413")
 	)
 	(bus_entry
-		(at 177.8 76.2)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e77682a3-991c-4175-b6be-add3827ebd12")
-	)
-	(bus_entry
 		(at 121.92 93.98)
 		(size 2.54 2.54)
 		(stroke
@@ -1540,6 +1531,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 86.36) (xy 166.37 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36b27148-93d1-458c-aaae-84b32f0eacc7")
+	)
+	(wire
+		(pts
 			(xy 22.86 38.1) (xy 45.72 38.1)
 		)
 		(stroke
@@ -1668,6 +1669,16 @@
 		)
 		(uuid "7dfff2c6-52c0-4028-987e-ce797c518bfa")
 	)
+	(wire
+		(pts
+			(xy 22.86 41.91) (xy 45.72 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e6fb158-6990-49d1-957f-627bb657f46b")
+	)
 	(bus
 		(pts
 			(xy 120.65 74.93) (xy 121.92 76.2)
@@ -1710,13 +1721,13 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 83.82) (xy 175.26 83.82)
+			(xy 175.26 78.74) (xy 166.37 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9717a166-3b93-47f2-8631-0864e5db7617")
+		(uuid "9b0c669e-8a7d-4e5a-97fd-1a1d49f34ef3")
 	)
 	(wire
 		(pts
@@ -1748,16 +1759,6 @@
 		)
 		(uuid "a71726c3-f84a-4a92-a263-b2166cffe4eb")
 	)
-	(wire
-		(pts
-			(xy 166.37 86.36) (xy 175.26 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a761d6c0-e15e-4d10-9f22-176a67c7c6f9")
-	)
 	(bus
 		(pts
 			(xy 22.86 30.48) (xy 45.72 30.48)
@@ -1780,16 +1781,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 78.74) (xy 175.26 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf0d022f-cb1b-41fb-8ef7-b51a643f6f69")
-	)
-	(wire
-		(pts
 			(xy 124.46 111.76) (xy 140.97 111.76)
 		)
 		(stroke
@@ -1797,6 +1788,26 @@
 			(type default)
 		)
 		(uuid "d039b0d8-9e14-40d1-bcab-3d7f2d607ac8")
+	)
+	(wire
+		(pts
+			(xy 175.26 83.82) (xy 166.37 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9e92ffc-3ef3-401a-8775-04e65a95695f")
+	)
+	(wire
+		(pts
+			(xy 175.26 81.28) (xy 166.37 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e438064a-9c64-49fa-a010-2795e194a203")
 	)
 	(wire
 		(pts
@@ -1838,23 +1849,13 @@
 		)
 		(uuid "f3cd6e09-0e01-4f3f-ad77-58260db60822")
 	)
-	(wire
-		(pts
-			(xy 166.37 81.28) (xy 175.26 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffce3adc-d265-47bd-9c82-3c1d1431b0be")
-	)
-	(label "SPI.~{CS}"
-		(at 166.37 78.74 0)
+	(label "SPI_~{CS}"
+		(at 175.26 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "03b3e9b4-4e9a-406c-918f-8d7134b262e1")
 	)
@@ -1928,6 +1929,16 @@
 		)
 		(uuid "746f19fc-83b5-44da-bdcb-7dd039642713")
 	)
+	(label "SPI_~{CS}"
+		(at 22.86 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "76415cbf-5262-44b6-adb1-847bb4bce29d")
+	)
 	(label "PULLDOWN_EN_6"
 		(at 124.46 116.84 0)
 		(effects
@@ -1989,12 +2000,12 @@
 		(uuid "99c52546-2e08-4ab9-830a-42b24c5b31f4")
 	)
 	(label "SPI.MISO"
-		(at 166.37 86.36 0)
+		(at 175.26 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "a9052044-e990-42a6-ac26-e068d0d442d8")
 	)
@@ -2019,12 +2030,12 @@
 		(uuid "aced87b7-7275-4912-be20-dd61587c494c")
 	)
 	(label "SPI.MOSI"
-		(at 166.37 83.82 0)
+		(at 175.26 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ae29ce7a-ce32-4f7c-8c13-14a667be9bd2")
 	)
@@ -2099,12 +2110,12 @@
 		(uuid "e9d8526c-750c-49c4-ac71-0512395dcec2")
 	)
 	(label "SPI.SCK"
-		(at 166.37 81.28 0)
+		(at 175.26 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "f155db31-2647-4090-a965-507e3515f8e2")
 	)
@@ -2140,7 +2151,7 @@
 		(uuid "51aa32df-9fea-46c5-8e32-ece502604fec")
 	)
 	(hierarchical_label "~{RST}"
-		(shape bidirectional)
+		(shape input)
 		(at 45.72 38.1 0)
 		(effects
 			(font
@@ -2171,6 +2182,17 @@
 			(justify left)
 		)
 		(uuid "d4e4bc7a-5d05-48f2-a283-5d1d96a7a275")
+	)
+	(hierarchical_label "SPI_~{CS}"
+		(shape input)
+		(at 45.72 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d6944009-fe0c-4b33-a72f-2e2e48c1e6e2")
 	)
 	(symbol
 		(lib_id "power:GND")

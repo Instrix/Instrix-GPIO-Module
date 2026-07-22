@@ -1639,6 +1639,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 267.97) (xy 63.5 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "095a784f-1f03-4560-bd26-668baf13b130")
+	)
+	(wire
+		(pts
 			(xy 171.45 35.56) (xy 161.29 35.56)
 		)
 		(stroke
@@ -1949,7 +1959,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 267.97) (xy 63.5 267.97)
+			(xy 41.91 271.78) (xy 63.5 271.78)
 		)
 		(stroke
 			(width 0)
@@ -4027,6 +4037,16 @@
 		)
 		(uuid "d786a4ff-74eb-4a88-8cf6-cc38dc3b76fb")
 	)
+	(wire
+		(pts
+			(xy 187.96 19.05) (xy 166.37 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7f8161d-954e-461c-a633-49089e307403")
+	)
 	(bus
 		(pts
 			(xy 33.02 157.48) (xy 38.1 157.48)
@@ -4397,6 +4417,16 @@
 		)
 		(uuid "05d2da1b-96ea-4c3e-8638-089864ea96c2")
 	)
+	(label "SPI_~{CS}"
+		(at 63.5 267.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "079d581e-af18-4a54-890d-ea730071477e")
+	)
 	(label "PULLDOWN_EN_0"
 		(at 40.64 118.11 0)
 		(effects
@@ -4416,6 +4446,16 @@
 			(justify left bottom)
 		)
 		(uuid "1e1b138e-2045-4e0b-9833-ed6c9b2279a9")
+	)
+	(label "SPI_~{CS}"
+		(at 166.37 19.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2201a25a-7181-4294-b5a2-f22c010556fe")
 	)
 	(label "PULLUP_EN_[0..7]"
 		(at 12.7 26.67 0)
@@ -4588,7 +4628,7 @@
 		(uuid "793b7d58-91c3-42e4-a4d0-4135d95d919c")
 	)
 	(label "EXP_~{RST}"
-		(at 63.5 267.97 180)
+		(at 63.5 271.78 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4880,6 +4920,17 @@
 			(justify left)
 		)
 		(uuid "ce7c551f-bfb6-4742-ad95-0962ad75cf6d")
+	)
+	(hierarchical_label "SPI_~{CS}"
+		(shape input)
+		(at 187.96 19.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ceed54be-dad6-4102-8233-a8f017da5f97")
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_DGS")
@@ -9563,7 +9614,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 85.09 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -11778,8 +11829,8 @@
 		)
 	)
 	(sheet
-		(at 17.78 248.92)
-		(size 24.13 26.67)
+		(at 17.78 252.73)
+		(size 24.13 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -11794,7 +11845,7 @@
 		)
 		(uuid "4d8bd8fa-4125-4939-a2d4-9b3df4a0a800")
 		(property "Sheetname" "Line Driver Expanders"
-			(at 17.78 248.2084 0)
+			(at 17.78 252.0184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11845,9 +11896,19 @@
 				(justify right)
 			)
 		)
-		(pin "~{RST}" bidirectional
-			(at 41.91 267.97 0)
+		(pin "~{RST}" input
+			(at 41.91 271.78 0)
 			(uuid "908816fa-2fbe-48ef-8694-eadf477d3cb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI_~{CS}" input
+			(at 41.91 267.97 0)
+			(uuid "797b3d49-5ab2-499b-8694-51efc71e428d")
 			(effects
 				(font
 					(size 1.27 1.27)
