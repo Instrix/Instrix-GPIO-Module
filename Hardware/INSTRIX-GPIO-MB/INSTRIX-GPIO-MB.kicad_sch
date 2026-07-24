@@ -267,6 +267,16 @@
 	)
 	(wire
 		(pts
+			(xy 231.14 30.48) (xy 241.3 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b874e21-1280-49aa-affb-fe1f39e067e5")
+	)
+	(wire
+		(pts
 			(xy 55.88 113.03) (xy 179.07 113.03)
 		)
 		(stroke
@@ -1036,7 +1046,7 @@
 		(uuid "3255b884-7f0d-47c6-94ae-f1c48977f418")
 	)
 	(label "USR_RST"
-		(at 231.14 31.75 0)
+		(at 231.14 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1746,6 +1756,16 @@
 		(pin "JTAG_BACK{JTAG}" bidirectional
 			(at 241.3 26.67 180)
 			(uuid "e46ba811-3c24-4de9-8876-1acae94e592a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USR_RST" input
+			(at 241.3 30.48 180)
+			(uuid "56aa8a5f-e88c-4672-bc2a-8508f0a69d18")
 			(effects
 				(font
 					(size 1.27 1.27)
