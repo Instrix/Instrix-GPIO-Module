@@ -4510,7 +4510,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0752K3L"
 			(at 173.99 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4521,6 +4521,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C276275" (at 173.99 60.96 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "bf07c95c-3ef7-408e-a532-4888d81fc7d3")
 		)
@@ -5775,7 +5778,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
 			(at 173.99 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -5786,6 +5789,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C60490" (at 173.99 69.85 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "d966ea42-1ce7-4c0d-a934-310237b4f59a")
 		)
@@ -6645,7 +6651,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0726K1L"
 			(at 116.84 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -6656,6 +6662,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C155697" (at 116.84 66.04 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "40019c38-1607-4ae8-8b83-9619eb697e85")
 		)

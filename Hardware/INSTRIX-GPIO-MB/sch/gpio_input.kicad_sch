@@ -8779,7 +8779,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "AA0402JR-070RL"
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-070RL"
 			(at 224.79 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8790,6 +8790,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C106231" (at 224.79 118.11 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "09bc30c6-d726-4dbf-94b0-7821c32f58e0")
 		)

@@ -4399,7 +4399,7 @@
 				(justify left)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" " RC0402FR-7D10KL"
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
 			(at 222.25 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4410,6 +4410,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C60490" (at 222.25 104.14 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "f5f92ddf-b5f0-4a98-8a18-3ff32658e5cd")
 		)
@@ -4737,7 +4740,7 @@
 				(justify left)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" " RC0402FR-7D10KL"
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
 			(at 198.12 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -4748,6 +4751,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C60490" (at 198.12 90.17 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "9a60821f-29ca-4dd0-bf4c-7494704c681e")
 		)

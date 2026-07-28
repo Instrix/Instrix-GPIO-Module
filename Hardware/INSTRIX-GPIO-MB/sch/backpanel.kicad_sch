@@ -6043,7 +6043,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 226.06 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -6086,7 +6086,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "MANUFACTURER_PART_NUMBER" "FMF25FPJR004-LH"
 			(at 226.06 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -6097,6 +6097,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C105388" (at 226.06 30.48 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "d000538a-4ebf-4430-9bb0-81c80ed41620")
 		)
@@ -6696,6 +6699,12 @@
 				)
 			)
 		)
+    (property "MANUFACTURER_PART_NUMBER" "AF0402FR-074K64L" (at 209.55 69.85 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "LCSC" "C705031" (at 209.55 69.85 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "8fa78138-41a5-4379-99e8-5302b219fa31")
 		)
@@ -7209,6 +7218,12 @@
 				)
 			)
 		)
+    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07470KL" (at 260.35 36.83 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "LCSC" "C137976" (at 260.35 36.83 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "03eb1fbd-11cb-45c2-bdf5-f59a6e3e731b")
 		)
@@ -8020,6 +8035,12 @@
 				)
 			)
 		)
+    (property "MANUFACTURER_PART_NUMBER" "AC0402FR-07124KL" (at 200.66 36.83 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "LCSC" "C226764" (at 200.66 36.83 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "ac5805e8-4cc1-4c17-adb8-08847d0fd9e9")
 		)
@@ -8226,7 +8247,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0775RL"
 			(at 111.76 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -8237,6 +8258,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C114757" (at 111.76 114.3 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "dcc9b091-0e2a-4cdf-aa46-37015b09187c")
 		)
@@ -8686,6 +8710,12 @@
 				)
 			)
 		)
+    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0741K2L" (at 209.55 60.96 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "LCSC" "C185416" (at 209.55 60.96 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "75d7ce86-a594-467d-9648-b216f0b1055b")
 		)
@@ -9012,7 +9042,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0775RL"
 			(at 111.76 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -9023,6 +9053,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C114757" (at 111.76 134.62 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "43f98514-b6af-4f8a-b1d7-00375882f8fb")
 		)
@@ -9347,6 +9380,12 @@
 				)
 			)
 		)
+    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 200.66 45.72 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "LCSC" "C60490" (at 200.66 45.72 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "bd49654a-d067-4b69-8914-37f15c6579aa")
 		)
