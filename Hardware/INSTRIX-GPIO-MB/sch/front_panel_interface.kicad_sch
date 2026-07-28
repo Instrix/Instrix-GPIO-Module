@@ -2671,7 +2671,7 @@
 		)
 		(uuid "8bc46c0b-56d0-4025-bd6b-191e0a77ac46")
 	)
-	(label "FP_IO[0..4]"
+	(label "FP_IO[0..2]"
 		(at 80.01 31.75 0)
 		(effects
 			(font
