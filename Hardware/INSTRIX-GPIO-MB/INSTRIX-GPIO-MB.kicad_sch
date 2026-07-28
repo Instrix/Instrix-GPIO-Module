@@ -1563,7 +1563,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd875a0e-27f5-470d-b7f6-1f8cfedf297c")
-		(property "Reference" "MH2"
+		(property "Reference" "MH3"
 			(at 160.02 180.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1625,7 +1625,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "MH2")
+					(reference "MH3")
 					(unit 1)
 				)
 			)
@@ -1643,7 +1643,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd665087-16ab-4f32-81c1-d9e9159a55c5")
-		(property "Reference" "MH3"
+		(property "Reference" "MH2"
 			(at 149.86 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1705,7 +1705,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "MH3")
+					(reference "MH2")
 					(unit 1)
 				)
 			)

@@ -5751,12 +5751,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02839e71-cf91-4e19-a6fc-9e8a5cf0b1a7")
-		(property "Reference" "TP8"
+		(property "Reference" "TP2"
 			(at 258.826 28.702 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5818,7 +5818,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "TP8")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -5836,7 +5836,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d7ca33b-20a2-4cd8-8e1e-4be6b1a144d3")
-		(property "Reference" "R58"
+		(property "Reference" "R7"
 			(at 227.584 28.702 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5921,7 +5921,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "R58")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -5940,7 +5940,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "102d7071-3cb7-4ec9-876c-e9158db85ae6")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR018"
 			(at 254 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -6001,7 +6001,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR02")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -6109,7 +6109,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "172232b4-9f08-4c2e-8bd4-8bf13a22c17c")
-		(property "Reference" "D97"
+		(property "Reference" "D1"
 			(at 185.42 34.2899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6164,6 +6164,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C135065"
+			(at 182.88 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "SMBJ30A-13-F"
+			(at 182.88 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "825395aa-4dc1-4ca2-b9d0-a4308ecffbee")
 		)
@@ -6173,7 +6195,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "D97")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -6191,7 +6213,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "174875de-5ca3-4a61-b650-dcb4ba6fd7d8")
-		(property "Reference" "#PWR0318"
+		(property "Reference" "#PWR07"
 			(at 180.34 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6252,7 +6274,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR0318")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -6270,7 +6292,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29131362-d7ee-4f68-b6d1-93f55c8900e4")
-		(property "Reference" "#PWR0312"
+		(property "Reference" "#PWR03"
 			(at 171.45 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -6330,7 +6352,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR0312")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -6348,7 +6370,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a320b71-f862-4611-b33f-45adf09cdd6a")
-		(property "Reference" "R172"
+		(property "Reference" "R6"
 			(at 207.01 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6422,7 +6444,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "R172")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -6440,7 +6462,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2eed6c93-9a86-486e-b75c-015bcf592580")
-		(property "Reference" "#PWR0300"
+		(property "Reference" "#PWR01"
 			(at 59.69 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -6500,7 +6522,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR0300")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -6518,7 +6540,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4bcdfd19-9fd1-442a-a37f-87b63aa462ee")
-		(property "Reference" "C3"
+		(property "Reference" "C5"
 			(at 218.44 71.1262 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6593,7 +6615,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "C3")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -6693,7 +6715,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "522e38e1-637d-476c-8b70-aceac8a50b53")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR013"
 			(at 241.3 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -6753,7 +6775,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR050")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -6771,7 +6793,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5493cbfe-e530-4404-85d0-58216b679088")
-		(property "Reference" "#PWR0301"
+		(property "Reference" "#PWR02"
 			(at 121.92 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -6831,7 +6853,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR0301")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -6849,7 +6871,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ae36366-ea5c-4004-a4a0-25e56a589150")
-		(property "Reference" "R168"
+		(property "Reference" "R8"
 			(at 257.81 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6924,7 +6946,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "R168")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -7098,7 +7120,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69330cd0-7369-480b-a922-0b61abb06de6")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR015"
 			(at 254 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7159,7 +7181,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR06")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -7178,7 +7200,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "830b90a9-4f70-4a17-8f2c-a17ce63d5e67")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR016"
 			(at 254 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -7239,7 +7261,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR08")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -7257,7 +7279,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92c4e78f-63db-40a5-b661-055b45647fea")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR09"
 			(at 180.34 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -7318,7 +7340,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR01")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -7336,7 +7358,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bf56e75-4d58-4947-b1d7-c5793ac257e6")
-		(property "Reference" "#PWR0331"
+		(property "Reference" "#PWR04"
 			(at 182.88 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -7396,7 +7418,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR0331")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -7496,7 +7518,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3528575-0c07-450d-9ca4-0d03f1ca09bb")
-		(property "Reference" "R169"
+		(property "Reference" "R3"
 			(at 198.12 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7570,7 +7592,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "R169")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -7588,7 +7610,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb219b94-fcd6-40cb-90b8-31fbd229c1e2")
-		(property "Reference" "Q51"
+		(property "Reference" "Q1"
 			(at 240.03 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7644,6 +7666,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C473333"
+			(at 240.03 33.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "CSD19532Q5B"
+			(at 240.03 33.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "330f7292-9f8a-4a04-8274-85916b758612")
 		)
@@ -7662,7 +7706,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "Q51")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -7680,7 +7724,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bd4feadc-7c1e-4628-ba89-f9e4b7017ddb")
-		(property "Reference" "R55"
+		(property "Reference" "R1"
 			(at 113.284 112.522 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7765,7 +7809,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "R55")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -7783,7 +7827,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c935270f-7885-4a13-8f2d-b50ebdfe99da")
-		(property "Reference" "#PWR0315"
+		(property "Reference" "#PWR019"
 			(at 265.43 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -7843,7 +7887,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR0315")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -7855,12 +7899,12 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb187d66-5571-4375-8875-d752eb7fede9")
-		(property "Reference" "TP7"
+		(property "Reference" "TP1"
 			(at 181.356 28.702 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7922,7 +7966,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "TP7")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -8139,7 +8183,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d08abf10-471b-41d8-b664-1944810ec1b8")
-		(property "Reference" "R171"
+		(property "Reference" "R5"
 			(at 207.01 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8214,7 +8258,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "R171")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -8310,7 +8354,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d718f7c8-9a36-4246-b58a-f3afcf987a47")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR08"
 			(at 190.5 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8370,7 +8414,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR049")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -8388,7 +8432,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e286a000-7f00-4886-bf3b-e7b5662ea9c1")
-		(property "Reference" "R56"
+		(property "Reference" "R2"
 			(at 113.284 132.842 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8473,7 +8517,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "R56")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -8491,7 +8535,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8632960-4242-4705-82c2-1b393df7ccef")
-		(property "Reference" "#PWR0329"
+		(property "Reference" "#PWR012"
 			(at 215.9 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8551,7 +8595,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR0329")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -8569,7 +8613,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9d42362-cc67-483c-9b05-0be011d57e31")
-		(property "Reference" "R170"
+		(property "Reference" "R4"
 			(at 198.12 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8643,7 +8687,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "R170")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -8660,7 +8704,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec3d2972-eae0-4037-ac38-a8b4b608406f")
-		(property "Reference" "U30"
+		(property "Reference" "U1"
 			(at 228.092 40.132 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8768,7 +8812,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "U30")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -8787,7 +8831,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "edb01338-0ab9-47aa-b6b0-2e5897c4712b")
-		(property "Reference" "#PWR0302"
+		(property "Reference" "#PWR017"
 			(at 254 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -8848,7 +8892,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR0302")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -8867,7 +8911,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f14dd209-2ad2-4638-ac1f-b098f9f9c4ce")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR014"
 			(at 251.46 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8928,7 +8972,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR04")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -8946,7 +8990,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f246f83b-3ab0-444f-a962-5f1a5f4c37da")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR06"
 			(at 180.34 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9007,7 +9051,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR07")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -9025,7 +9069,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f2ebd35c-3674-48d9-8674-e2ad85d5f1d5")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR010"
 			(at 180.34 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -9086,7 +9130,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR03")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -9103,7 +9147,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb1c7664-c0ac-454b-a8f4-b0bdd9b0b23e")
-		(property "Reference" "C81"
+		(property "Reference" "C3"
 			(at 125.73 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9188,7 +9232,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "C81")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -9206,7 +9250,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fbd71cd0-70c8-4b31-b79e-9d5e00ae9e4c")
-		(property "Reference" "#PWR0330"
+		(property "Reference" "#PWR011"
 			(at 210.82 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9266,7 +9310,7 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/09685b0f-7cfb-4d57-834d-e643c6d5668b"
-					(reference "#PWR0330")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
