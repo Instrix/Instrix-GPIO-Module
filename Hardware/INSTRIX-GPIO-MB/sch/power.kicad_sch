@@ -8027,7 +8027,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL1010-XXX"
+		(property "Footprint" "Instrix_Inductor:IND-SMD_L8.0-W8.0_FNR80XXS"
 			(at 154.94 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8070,12 +8070,28 @@
 				)
 			)
 		)
-    (property "MANUFACTURER_PART_NUMBER" "XAL1010-682MED" (at 154.94 57.15 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C3911637" (at 154.94 57.15 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "MANUFACTURER_PART_NUMBER" "FNR8040S6R8MT"
+			(at 154.94 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C168125"
+			(at 154.94 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9f8cd618-7eb7-4cb1-90fd-bc874ca44341")
 		)
