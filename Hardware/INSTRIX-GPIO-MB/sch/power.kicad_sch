@@ -3767,9 +3767,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C138687" (at 82.55 53.34 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C138687"
+			(at 82.55 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "56674041-df9a-47de-a3c7-fcd9785d082f")
 		)
@@ -4186,9 +4194,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C2173059" (at 105.41 66.04 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C2173059"
+			(at 105.41 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "34e60f83-4e01-46a1-9d73-eb1e1b29bbf2")
 		)
@@ -4527,9 +4543,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C276275" (at 173.99 60.96 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C276275"
+			(at 173.99 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bf07c95c-3ef7-408e-a532-4888d81fc7d3")
 		)
@@ -5292,9 +5316,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C161115" (at 143.51 49.53 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C161115"
+			(at 143.51 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "14513262-8650-4dec-97fc-f7c258f106d5")
 		)
@@ -5616,9 +5648,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C161115" (at 95.25 53.34 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C161115"
+			(at 95.25 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "39464932-54da-478f-9d96-aed832b6e3a9")
 		)
@@ -5801,9 +5841,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C60490" (at 173.99 69.85 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C60490"
+			(at 173.99 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d966ea42-1ce7-4c0d-a934-310237b4f59a")
 		)
@@ -6674,9 +6722,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C155697" (at 116.84 66.04 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C155697"
+			(at 116.84 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "40019c38-1607-4ae8-8b83-9619eb697e85")
 		)
@@ -7601,9 +7657,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C527009" (at 162.56 60.96 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C527009"
+			(at 162.56 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "22654ff7-d7d2-4b3a-b160-51c568fdd74d")
 		)
@@ -7953,7 +8017,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7uH"
+		(property "Value" "6.8uH"
 			(at 154.94 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7963,7 +8027,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL1010-XXX"
 			(at 154.94 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8006,6 +8070,12 @@
 				)
 			)
 		)
+    (property "MANUFACTURER_PART_NUMBER" "XAL1010-682MED" (at 154.94 57.15 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+    (property "LCSC" "C3911637" (at 154.94 57.15 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "2"
 			(uuid "9f8cd618-7eb7-4cb1-90fd-bc874ca44341")
 		)

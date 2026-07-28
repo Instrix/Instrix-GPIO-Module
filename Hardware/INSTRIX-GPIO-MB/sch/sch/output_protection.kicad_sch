@@ -2682,9 +2682,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C112291" (at 138.43 111.76 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C112291"
+			(at 138.43 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fb5c3986-7133-4592-8549-ebd9dac889aa")
 		)
@@ -2820,7 +2828,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Instrix_Diode:X1SON-2_L1.0-W0.6-P0.65-BI-1"
 			(at 82.55 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -3944,9 +3952,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C112291" (at 138.43 194.31 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C112291"
+			(at 138.43 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0678c25b-7a92-424b-b043-560d7c15b28c")
 		)
@@ -4190,7 +4206,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Instrix_Diode:X1SON-2_L1.0-W0.6-P0.65-BI-1"
 			(at 82.55 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4491,7 +4507,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Instrix_Diode:X1SON-2_L1.0-W0.6-P0.65-BI-1"
 			(at 82.55 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -4653,9 +4669,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C112291" (at 138.43 128.27 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C112291"
+			(at 138.43 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "813594af-cea6-466e-8f2c-193ee3c52347")
 		)
@@ -4871,9 +4895,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C112291" (at 138.43 78.74 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C112291"
+			(at 138.43 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3fe65d6b-e2e2-4274-8c03-26e439546638")
 		)
@@ -5089,9 +5121,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C112291" (at 138.43 161.29 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C112291"
+			(at 138.43 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9754bdc3-c81b-4cdd-b794-10ad8f70d016")
 		)
@@ -5145,7 +5185,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Instrix_Diode:X1SON-2_L1.0-W0.6-P0.65-BI-1"
 			(at 82.55 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5637,9 +5677,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C112291" (at 138.43 144.78 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C112291"
+			(at 138.43 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c8de85fc-5ee8-42f2-9a54-6e6ca232b1ed")
 		)
@@ -5994,7 +6042,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Instrix_Diode:X1SON-2_L1.0-W0.6-P0.65-BI-1"
 			(at 82.55 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6156,9 +6204,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C112291" (at 138.43 95.25 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C112291"
+			(at 138.43 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "390b0fb9-10b0-4532-bb83-d6eb842c969e")
 		)
@@ -6320,7 +6376,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Instrix_Diode:X1SON-2_L1.0-W0.6-P0.65-BI-1"
 			(at 82.55 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -6564,9 +6620,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C112291" (at 138.43 177.8 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C112291"
+			(at 138.43 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "437c8c5b-f84c-4849-bcea-333c574c0b88")
 		)
@@ -6702,7 +6766,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Instrix_Diode:X1SON-2_L1.0-W0.6-P0.65-BI-1"
 			(at 82.55 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7000,7 +7064,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Instrix_Diode:X1SON-2_L1.0-W0.6-P0.65-BI-1"
 			(at 82.55 100.33 0)
 			(hide yes)
 			(show_name no)

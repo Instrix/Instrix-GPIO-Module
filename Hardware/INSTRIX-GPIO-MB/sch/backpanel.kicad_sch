@@ -6097,9 +6097,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C844693" (at 226.06 30.48 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C844693"
+			(at 226.06 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d000538a-4ebf-4430-9bb0-81c80ed41620")
 		)
@@ -6271,12 +6279,28 @@
 				)
 			)
 		)
-    (property "MANUFACTURER_PART_NUMBER" "GCJ188R71H104KA12D" (at 210.82 35.56 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C161115" (at 210.82 35.56 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "MANUFACTURER_PART_NUMBER" "GCJ188R71H104KA12D"
+			(at 210.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C161115"
+			(at 210.82 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c336ae23-074a-46de-9f2e-ccf46c86ad9f")
 		)
@@ -6705,12 +6729,28 @@
 				)
 			)
 		)
-    (property "MANUFACTURER_PART_NUMBER" "AF0402FR-074K64L" (at 209.55 69.85 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C705031" (at 209.55 69.85 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "MANUFACTURER_PART_NUMBER" "AF0402FR-074K64L"
+			(at 209.55 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C705031"
+			(at 209.55 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8fa78138-41a5-4379-99e8-5302b219fa31")
 		)
@@ -6882,12 +6922,28 @@
 				)
 			)
 		)
-    (property "MANUFACTURER_PART_NUMBER" "GCJ188R71H333KA12D" (at 215.9 72.39 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C2173059" (at 215.9 72.39 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "MANUFACTURER_PART_NUMBER" "GCJ188R71H333KA12D"
+			(at 215.9 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2173059"
+			(at 215.9 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5176ff71-16a1-4e37-a812-3dc77af6cae6")
 		)
@@ -6981,12 +7037,28 @@
 				)
 			)
 		)
-    (property "MANUFACTURER_PART_NUMBER" "CL05B103KA5NNNC" (at 63.5 154.94 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C318576" (at 63.5 154.94 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "MANUFACTURER_PART_NUMBER" "CL05B103KA5NNNC"
+			(at 63.5 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C318576"
+			(at 63.5 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4a144c15-8fe9-4fc7-af8e-207d1f0a483b")
 		)
@@ -7236,12 +7308,28 @@
 				)
 			)
 		)
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07470KL" (at 260.35 36.83 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C137976" (at 260.35 36.83 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07470KL"
+			(at 260.35 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C137976"
+			(at 260.35 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "03eb1fbd-11cb-45c2-bdf5-f59a6e3e731b")
 		)
@@ -7961,12 +8049,28 @@
 				)
 			)
 		)
-    (property "MANUFACTURER_PART_NUMBER" "CL05B103KA5NNNC" (at 54.61 154.94 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C318576" (at 54.61 154.94 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "MANUFACTURER_PART_NUMBER" "CL05B103KA5NNNC"
+			(at 54.61 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C318576"
+			(at 54.61 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4d046584-63e2-4fec-b1be-b99ac98f6a92")
 		)
@@ -8059,12 +8163,28 @@
 				)
 			)
 		)
-    (property "MANUFACTURER_PART_NUMBER" "AC0402FR-07124KL" (at 200.66 36.83 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C226764" (at 200.66 36.83 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "MANUFACTURER_PART_NUMBER" "AC0402FR-07124KL"
+			(at 200.66 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C226764"
+			(at 200.66 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ac5805e8-4cc1-4c17-adb8-08847d0fd9e9")
 		)
@@ -8282,9 +8402,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C114757" (at 111.76 114.3 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C114757"
+			(at 111.76 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "dcc9b091-0e2a-4cdf-aa46-37015b09187c")
 		)
@@ -8734,12 +8862,28 @@
 				)
 			)
 		)
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0741K2L" (at 209.55 60.96 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C185416" (at 209.55 60.96 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0741K2L"
+			(at 209.55 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C185416"
+			(at 209.55 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "75d7ce86-a594-467d-9648-b216f0b1055b")
 		)
@@ -9077,9 +9221,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C114757" (at 111.76 134.62 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C114757"
+			(at 111.76 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "43f98514-b6af-4f8a-b1d7-00375882f8fb")
 		)
@@ -9404,12 +9556,28 @@
 				)
 			)
 		)
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 200.66 45.72 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 200.66 45.72 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 200.66 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 200.66 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bd49654a-d067-4b69-8914-37f15c6579aa")
 		)
@@ -10033,9 +10201,17 @@
 				)
 			)
 		)
-    (property "LCSC" "C2167446" (at 121.92 154.94 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "LCSC" "C2167446"
+			(at 121.92 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d0ec7b53-04fa-47c5-afc5-45ff93e1193d")
 		)

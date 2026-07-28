@@ -5118,15 +5118,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 161.29 203.2 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 161.29 203.2 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 161.29 203.2 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 161.29 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 161.29 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 161.29 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9a0a2ac9-631b-4c7a-997c-c04c16138119")
 		)
@@ -5518,15 +5542,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 138.43 176.53 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 138.43 176.53 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 138.43 176.53 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 138.43 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 138.43 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 138.43 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "32d65f55-9afe-4d55-b610-8b5ea347007a")
 		)
@@ -5723,15 +5771,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 85.09 101.6 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 85.09 101.6 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 85.09 101.6 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 85.09 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 85.09 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 85.09 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f87ed392-11c7-4d8c-b11c-da77cfcc1e1c")
 		)
@@ -5818,15 +5890,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 85.09 210.82 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 85.09 210.82 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 85.09 210.82 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 85.09 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 85.09 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 85.09 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1c3b9249-09c1-4558-8957-2a6ac8bf7d25")
 		)
@@ -6105,15 +6201,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 50.8 203.2 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 50.8 203.2 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 50.8 203.2 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 50.8 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6e755203-823d-4b13-8d7e-f0159cf08cb4")
 		)
@@ -6198,15 +6318,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 76.2 138.43 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 76.2 138.43 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 76.2 138.43 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 76.2 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 76.2 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 76.2 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b5d00969-833b-4a31-82b7-552231e2003e")
 		)
@@ -6294,15 +6438,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 138.43 231.14 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 138.43 231.14 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 138.43 231.14 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 138.43 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 138.43 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 138.43 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1c324470-670a-4418-9c72-44121ccc564c")
 		)
@@ -6389,15 +6557,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 50.8 93.98 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 50.8 93.98 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 50.8 93.98 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 50.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 50.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 50.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7976019e-4ec6-46ed-ac44-243c0b88b6e0")
 		)
@@ -6483,15 +6675,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 135.89 193.04 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 135.89 193.04 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 135.89 193.04 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 135.89 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 135.89 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 135.89 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c66a9226-23da-4c73-aff2-f458dc6f1092")
 		)
@@ -6579,15 +6795,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 127.0 46.99 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 127.0 46.99 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 127.0 46.99 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 127 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d59f4e25-2250-4456-8539-bfd436780bef")
 		)
@@ -6674,15 +6914,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 85.09 46.99 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 85.09 46.99 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 85.09 46.99 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 85.09 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 85.09 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 85.09 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4e14155c-5ed5-4e24-aa2c-1bd32077b764")
 		)
@@ -6770,15 +7034,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 161.29 93.98 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 161.29 93.98 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 161.29 93.98 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 161.29 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 161.29 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 161.29 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "42d6bd8e-8511-4673-b0d2-4f1f412c7fb0")
 		)
@@ -6865,15 +7153,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 50.8 148.59 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 50.8 148.59 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 50.8 148.59 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 50.8 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 50.8 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 50.8 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "564e3c25-0a8a-4ec9-aed7-adb0c7eee98d")
 		)
@@ -7072,15 +7384,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 73.66 121.92 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 73.66 121.92 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 73.66 121.92 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 73.66 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 73.66 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 73.66 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "01572663-fc02-4f5f-bd02-fad174aca239")
 		)
@@ -7167,15 +7503,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 85.09 156.21 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 85.09 156.21 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 85.09 156.21 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 85.09 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 85.09 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 85.09 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ec8b9cba-d168-4144-8034-cd52d8307d31")
 		)
@@ -7374,15 +7734,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 127.0 54.61 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 127.0 54.61 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 127.0 54.61 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 127 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 127 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 127 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8a2d2f79-56cc-446c-b750-71ef7c4cc683")
 		)
@@ -7468,15 +7852,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 135.89 83.82 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 135.89 83.82 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 135.89 83.82 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 135.89 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 135.89 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 135.89 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "22d1cff5-c8b0-4698-b8ce-75aff5b2a801")
 		)
@@ -7564,15 +7972,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 138.43 67.31 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 138.43 67.31 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 138.43 67.31 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 138.43 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 138.43 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 138.43 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d4d8b23d-e6b5-42e3-add8-89e3c43b0c2d")
 		)
@@ -7659,15 +8091,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 85.09 54.61 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 85.09 54.61 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 85.09 54.61 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 85.09 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 85.09 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 85.09 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4b315632-4d06-45a2-ad1d-f7e25909aeab")
 		)
@@ -7755,15 +8211,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 127.0 156.21 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 127.0 156.21 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 127.0 156.21 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 127 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 127 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 127 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "44d9e233-3b47-404a-afd0-6c17bdf3c7c1")
 		)
@@ -8074,15 +8554,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 161.29 148.59 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 161.29 148.59 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 161.29 148.59 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 161.29 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 161.29 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 161.29 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4740f967-e57f-4260-8d1a-8873995467c9")
 		)
@@ -8169,15 +8673,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 73.66 176.53 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 73.66 176.53 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 73.66 176.53 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 73.66 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 73.66 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 73.66 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1d09d7aa-334f-456f-9478-25cb446d2a52")
 		)
@@ -8347,15 +8875,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 85.09 218.44 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 85.09 218.44 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 85.09 218.44 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 85.09 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 85.09 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 85.09 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5acae8fe-dff2-48ee-9ea9-2da41fae4d2c")
 		)
@@ -8443,15 +8995,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 127.0 218.44 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 127.0 218.44 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 127.0 218.44 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 127 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 127 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 127 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "99305902-5540-4eea-b464-3cac878da297")
 		)
@@ -8538,15 +9114,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 50.8 39.37 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 50.8 39.37 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 50.8 39.37 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 50.8 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 50.8 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 50.8 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bd7f77fc-8006-4ebe-9003-7e42b4761745")
 		)
@@ -8742,15 +9342,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 76.2 83.82 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 76.2 83.82 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 76.2 83.82 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 76.2 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 76.2 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 76.2 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "16869143-1523-4342-823e-368ed0978ff7")
 		)
@@ -8838,15 +9462,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 127.0 109.22 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 127.0 109.22 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 127.0 109.22 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 127 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 127 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 127 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "464bb572-f61d-4db9-af22-5e893ff6fbf5")
 		)
@@ -9237,15 +9885,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 73.66 67.31 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 73.66 67.31 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 73.66 67.31 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 73.66 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 73.66 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 73.66 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3e6aa4f7-14a0-425e-ae0a-c1ce13ebb0d2")
 		)
@@ -9769,15 +10441,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 76.2 29.21 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 76.2 29.21 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 76.2 29.21 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 76.2 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 76.2 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 76.2 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5c849b49-52de-4b2e-a92e-c2ae6becd87f")
 		)
@@ -10222,15 +10918,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 85.09 163.83 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 85.09 163.83 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 85.09 163.83 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 85.09 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 85.09 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 85.09 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8c882f81-bc1a-4a62-81b7-98f0e05a2dd5")
 		)
@@ -10318,15 +11038,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 127.0 101.6 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 127.0 101.6 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 127.0 101.6 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 127 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 127 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 127 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c38b0cff-db00-449c-97c7-e4dda25c681b")
 		)
@@ -10413,15 +11157,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 73.66 231.14 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 73.66 231.14 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 73.66 231.14 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 73.66 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 73.66 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 73.66 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0ec744b9-3ea0-4b1f-b0cd-cac4ac05cc34")
 		)
@@ -10509,15 +11277,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 161.29 39.37 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 161.29 39.37 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 161.29 39.37 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 161.29 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 161.29 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 161.29 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6713ca58-6dcf-463c-8197-15502ad3563d")
 		)
@@ -10603,15 +11395,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 135.89 29.21 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 135.89 29.21 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 135.89 29.21 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 135.89 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 135.89 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 135.89 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7ddbdd41-d23e-407f-aebb-91581bfcdc49")
 		)
@@ -11032,15 +11848,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 138.43 121.92 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 138.43 121.92 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 138.43 121.92 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 138.43 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 138.43 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 138.43 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "596729d7-f676-443d-b825-429c719027e9")
 		)
@@ -11402,15 +12242,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 127.0 210.82 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 127.0 210.82 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 127.0 210.82 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 127 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 127 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 127 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "777577c5-0bf8-4b55-87a7-1795e7a4f04e")
 		)
@@ -11495,15 +12359,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 76.2 193.04 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 76.2 193.04 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 76.2 193.04 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 76.2 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 76.2 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 76.2 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2ae7ac77-5e6e-4fb7-88c9-7a146075f68d")
 		)
@@ -12198,15 +13086,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 135.89 138.43 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL" (at 135.89 138.43 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60491" (at 135.89 138.43 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 135.89 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07100KL"
+			(at 135.89 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60491"
+			(at 135.89 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "46bb1a55-aba3-4099-9209-dc1d70058adc")
 		)
@@ -12516,15 +13428,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 85.09 109.22 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 85.09 109.22 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 85.09 109.22 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 85.09 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 85.09 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 85.09 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1161977a-4ba2-4ede-ac84-c76053af4f95")
 		)
@@ -12612,15 +13548,39 @@
 				)
 			)
 		)
-    (property "Tolerance" "1%" (at 127.0 163.83 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL" (at 127.0 163.83 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
-    (property "LCSC" "C60490" (at 127.0 163.83 0)
-      (effects (font (size 1.27 1.27)) (hide yes))
-    )
+		(property "Tolerance" "1%"
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-0710KL"
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C60490"
+			(at 127 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e11b2fa1-7db6-49ea-98ba-df19d241caa1")
 		)
