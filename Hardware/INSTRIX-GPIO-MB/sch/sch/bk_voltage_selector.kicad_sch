@@ -1769,7 +1769,7 @@
 				)
 			)
 		)
-		(property "Voltage" "6.3V"
+		(property "Voltage" "10V"
 			(at 162.306 72.644 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2719,7 +2719,7 @@
 				)
 			)
 		)
-		(property "Voltage" "6.3V"
+		(property "Voltage" "10V"
 			(at 162.306 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3590,7 +3590,7 @@
 				)
 			)
 		)
-		(property "Voltage" "6.3V"
+		(property "Voltage" "10V"
 			(at 107.696 65.024 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4363,7 +4363,7 @@
 				)
 			)
 		)
-		(property "Voltage" "6.3V"
+		(property "Voltage" "10V"
 			(at 162.306 143.764 0)
 			(show_name no)
 			(do_not_autoplace no)

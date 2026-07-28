@@ -3831,12 +3831,6 @@
 		(uuid "561dce28-f355-459a-b975-4db99206d97b")
 	)
 	(junction
-		(at 209.55 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "583f4591-3f1d-4716-bbcb-f6228dac10d3")
-	)
-	(junction
 		(at 81.28 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4817,16 +4811,6 @@
 			(type default)
 		)
 		(uuid "bd5ee822-13c9-4541-a641-eb334d2aa6ce")
-	)
-	(wire
-		(pts
-			(xy 209.55 133.35) (xy 209.55 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bdc38373-bf73-443c-bcb5-2b61849b30a1")
 	)
 	(wire
 		(pts
@@ -6666,7 +6650,7 @@
 				)
 			)
 		)
-		(property "Voltage" "6.3V"
+		(property "Voltage" "10V"
 			(at 52.324 91.694 0)
 			(show_name no)
 			(do_not_autoplace no)
