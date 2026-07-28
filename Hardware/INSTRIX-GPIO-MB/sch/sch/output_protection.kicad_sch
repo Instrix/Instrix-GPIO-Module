@@ -2961,7 +2961,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 111.76 194.31 90)
 			(hide yes)
 			(show_name no)
@@ -2972,7 +2972,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 111.76 194.31 90)
 			(hide yes)
 			(show_name no)
@@ -3072,7 +3072,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 104.14 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -3083,7 +3083,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 104.14 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -3455,7 +3455,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 104.14 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -3466,7 +3466,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 104.14 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -3730,7 +3730,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 111.76 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -3741,7 +3741,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 111.76 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -4413,7 +4413,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 111.76 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -4424,7 +4424,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 111.76 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -5286,7 +5286,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 111.76 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -5297,7 +5297,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 111.76 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -5397,7 +5397,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 104.14 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -5408,7 +5408,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 104.14 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -5834,7 +5834,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 104.14 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -5845,7 +5845,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 104.14 144.78 90)
 			(hide yes)
 			(show_name no)

@@ -2985,7 +2985,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "04026D104KAT2A"
 			(at 179.07 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2996,6 +2996,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C2176584" (at 179.07 114.3 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "f73b0f45-52db-46ba-bb5f-e173bfe0da93")
 		)

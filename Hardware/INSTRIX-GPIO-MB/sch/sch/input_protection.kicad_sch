@@ -4336,7 +4336,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 105.41 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -4347,7 +4347,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 105.41 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -4447,7 +4447,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 105.41 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -4458,7 +4458,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 105.41 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -5498,7 +5498,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 113.03 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -5509,7 +5509,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 113.03 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -5799,7 +5799,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 113.03 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -5810,7 +5810,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 113.03 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -6247,7 +6247,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "GRM155R61A104KA01D"
 			(at 261.62 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6258,6 +6258,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C76997" (at 261.62 142.24 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "b9aff050-751b-4a96-9fb6-7bad3787af93")
 		)
@@ -6461,7 +6464,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "GRM155R61A104KA01D"
 			(at 248.92 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6472,6 +6475,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C76997" (at 248.92 142.24 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "33de9420-7d7e-458e-802a-ad098c69b96c")
 		)
@@ -6996,7 +7002,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 113.03 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -7007,7 +7013,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 113.03 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -7189,7 +7195,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 105.41 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -7200,7 +7206,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 105.41 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -8573,7 +8579,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 105.41 113.03 90)
 			(hide yes)
 			(show_name no)
@@ -8584,7 +8590,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 105.41 113.03 90)
 			(hide yes)
 			(show_name no)
@@ -9228,7 +9234,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "GRM155R61A104KA01D"
 			(at 236.22 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -9239,6 +9245,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C76997" (at 236.22 142.24 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "a06802e1-2114-458a-a45c-9fb2ab918dde")
 		)
@@ -10098,7 +10107,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "GRM155R61A104KA01D"
 			(at 223.52 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -10109,6 +10118,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C76997" (at 223.52 142.24 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "d91194f3-aad1-4138-b2cc-695c20528d20")
 		)
@@ -10359,7 +10371,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C258194"
+		(property "LCSC" "C19726"
 			(at 113.03 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -10370,7 +10382,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BAT54S"
+		(property "MANUFACTURER_PART_NUMBER" "BAT54SLT1G"
 			(at 113.03 63.5 90)
 			(hide yes)
 			(show_name no)

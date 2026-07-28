@@ -6439,7 +6439,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "04026D104KAT2A"
 			(at 236.22 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6450,6 +6450,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C2176584" (at 236.22 106.68 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "2017bb74-543c-4f16-9b0e-136a9aafb162")
 		)
@@ -6855,7 +6858,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "MANUFACTURER_PART_NUMBER" "CL05A105KP5NNNC"
 			(at 229.87 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -6866,6 +6869,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C14445" (at 229.87 158.75 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "7476fda8-e197-4580-8372-2ff8e04db868")
 		)
@@ -7507,7 +7513,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "04026D104KAT2A"
 			(at 179.07 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -7518,6 +7524,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C2176584" (at 179.07 158.75 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "4d1a1db7-3343-4eb2-8f97-111d7e132e41")
 		)
@@ -8079,7 +8088,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "04026D104KAT2A"
 			(at 191.77 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -8090,6 +8099,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C2176584" (at 191.77 158.75 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "9fab5032-7e8e-4a0c-9bf1-be44d0d90256")
 		)
@@ -8181,7 +8193,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "MANUFACTURER_PART_NUMBER" "CL05A105KP5NNNC"
 			(at 205.74 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -8192,6 +8204,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C14445" (at 205.74 158.75 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "5f0ec8e0-d566-4e28-81d6-9d102f63d2a5")
 		)
@@ -8283,7 +8298,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "GRM155R61A104KA01D"
 			(at 241.3 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -8294,6 +8309,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C76997" (at 241.3 158.75 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "5ace14be-c11b-45cb-8219-37fb6c70516a")
 		)
@@ -10196,7 +10214,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "GRM155R61A104KA01D"
 			(at 217.17 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -10207,6 +10225,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C76997" (at 217.17 158.75 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "45fc3449-799c-4fee-8459-b7ecd9c74a2b")
 		)

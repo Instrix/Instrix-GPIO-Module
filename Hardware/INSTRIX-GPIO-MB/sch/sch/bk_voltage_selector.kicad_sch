@@ -1779,7 +1779,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "GRM155R61A104KA01D"
 			(at 156.21 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1790,6 +1790,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C76997" (at 156.21 69.85 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "9cf20a71-57b7-4767-8277-27d22ab56952")
 		)
@@ -2747,7 +2750,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "GRM155R61A104KA01D"
 			(at 156.21 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2758,6 +2761,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C76997" (at 156.21 105.41 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "45ddf123-db95-4841-8af7-dc33b8004db9")
 		)
@@ -3648,7 +3654,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "MANUFACTURER_PART_NUMBER" "CL05A105KP5NNNC"
 			(at 101.6 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3659,6 +3665,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C14445" (at 101.6 62.23 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "26ddd3cf-bc59-40cd-85ef-f36341292eca")
 		)
@@ -4433,7 +4442,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "C0402C104K9PAC"
+		(property "MANUFACTURER_PART_NUMBER" "GRM155R61A104KA01D"
 			(at 156.21 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -4444,6 +4453,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C76997" (at 156.21 140.97 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "794b8da3-1c36-474b-a647-c4af9b2b6d09")
 		)
@@ -4845,7 +4857,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "MANUFACTURER_PART_NUMBER" "CL05A105KQ5NNNC"
 			(at 101.6 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4856,6 +4868,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C107372" (at 101.6 97.79 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "a14a757d-b5f8-41fe-acee-0774fb9adf2b")
 		)
@@ -4959,7 +4974,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "MANUFACTURER_PART_NUMBER" "CL05A105KQ5NNNC"
 			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4970,6 +4985,9 @@
 				)
 			)
 		)
+    (property "LCSC" "C107372" (at 101.6 133.35 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
 		(pin "1"
 			(uuid "b4b5f9ae-d6b7-4eb8-be7a-50dc88216b98")
 		)
