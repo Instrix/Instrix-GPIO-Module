@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "f00bfff8-75fb-4976-8c86-ef3cec9cc07c")
 	(paper "A4")
+	(title_block
+		(title "Front Panel Interface")
+		(date "2026-04-09")
+		(rev "V1.0")
+		(comment 1 "Engineer: Afonso Muralha")
+	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x18"
 			(pin_names
@@ -907,6 +913,12 @@
 		)
 		(uuid "66a79c6b-0214-4ac5-ab58-18960eea3a97")
 	)
+	(junction
+		(at 193.04 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e44ffb3-7f38-424f-a704-afc25b3b5094")
+	)
 	(bus_entry
 		(at 222.25 100.33)
 		(size -2.54 2.54)
@@ -1251,6 +1263,26 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 95.25) (xy 193.04 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02891c96-3f6b-42e8-8a07-f4c83281bf4a")
+	)
+	(wire
+		(pts
+			(xy 193.04 97.79) (xy 213.36 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "075eb28a-3c2b-4aea-97a2-5383a55b45fe")
+	)
+	(wire
+		(pts
 			(xy 67.31 87.63) (xy 67.31 88.9)
 		)
 		(stroke
@@ -1308,16 +1340,6 @@
 			(type default)
 		)
 		(uuid "0e23a4fa-8156-471b-b1ff-b800ad3fc27f")
-	)
-	(wire
-		(pts
-			(xy 204.47 91.44) (xy 204.47 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0fa345a4-3bdc-42da-b8b4-ff32cbff9cb6")
 	)
 	(wire
 		(pts
@@ -1448,6 +1470,16 @@
 			(type default)
 		)
 		(uuid "2c051733-a26d-4ed9-8321-48d0c9e45470")
+	)
+	(wire
+		(pts
+			(xy 193.04 95.25) (xy 193.04 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32422ad7-0d14-4610-89ff-f317d7ecf0eb")
 	)
 	(bus
 		(pts
@@ -1671,16 +1703,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 95.25) (xy 204.47 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80c8c564-8bca-4c43-8ced-281856b19dbe")
-	)
-	(wire
-		(pts
 			(xy 191.77 130.81) (xy 219.71 130.81)
 		)
 		(stroke
@@ -1841,7 +1863,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 97.79) (xy 213.36 97.79)
+			(xy 191.77 97.79) (xy 193.04 97.79)
 		)
 		(stroke
 			(width 0)
@@ -3064,83 +3086,6 @@
 		(uuid "f4f5716e-f98c-4195-9931-13175dffb5c7")
 	)
 	(symbol
-		(lib_id "power:VBUS")
-		(at 204.47 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "31cbd842-53a3-4637-aa94-9e4056097ff8")
-		(property "Reference" "#PWR0298"
-			(at 204.47 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "FP_3V3"
-			(at 204.47 87.122 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 204.47 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 204.47 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 204.47 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "63b60934-7226-489a-9a64-82112ed64cec")
-		)
-		(instances
-			(project "INSTRIX-GPIO-MB"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/b827d6b8-30ba-4901-a10c-b65a483e2025"
-					(reference "#PWR0298")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x18")
 		(at 55.88 114.3 0)
 		(mirror y)
@@ -3810,7 +3755,7 @@
 				)
 			)
 		)
-		(property "Value" "FP_5V"
+		(property "Value" "VCC5V"
 			(at 213.36 87.122 0)
 			(show_name no)
 			(do_not_autoplace no)

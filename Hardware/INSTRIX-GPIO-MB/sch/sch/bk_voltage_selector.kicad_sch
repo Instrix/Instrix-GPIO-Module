@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "153f2956-d46f-4238-b7d9-8eac1917fe8b")
 	(paper "A4")
+	(title_block
+		(title "Bank Voltage Selector")
+		(date "2026-04-09")
+		(rev "V1.0")
+		(comment 1 "Engineer: Afonso Muralha")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers

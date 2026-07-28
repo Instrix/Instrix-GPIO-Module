@@ -6,6 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "MCU - System")
+		(date "2026-04-09")
+		(rev "V1.0")
+		(comment 1 "Engineer: Afonso Muralha")
 	)
 	(lib_symbols
 		(symbol "Device:C"
