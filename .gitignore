@@ -43,3 +43,7 @@ fp-info-cache
 *.kicad_prl
 
 .claude
+
+# MkDocs build output
+/_site/
+/site/

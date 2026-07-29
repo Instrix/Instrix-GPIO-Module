@@ -1,0 +1,66 @@
+site_name: INSTRIX GPIO Module
+site_description: Design documentation and programmer's reference for the INSTRIX GPIO Module (Eurocard digital I/O board)
+site_url: https://instrix.github.io/Instrix-GPIO-Module/
+repo_url: https://github.com/Instrix/Instrix-GPIO-Module
+repo_name: Instrix-GPIO-Module
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+    - content.action.edit
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - Design:
+      - Architecture Overview: design/architecture.md
+      - Power: design/power.md
+      - GPIO Channel Protection: design/protection.md
+      - Level Translation & Bank Voltage: design/level-translation.md
+      - MCU & System: design/mcu.md
+      - Connectors: design/connectors.md
+  - Programmer's Reference:
+      - Overview: reference/overview.md
+      - Backplane Connector (J1): reference/backplane-connector.md
+      - Front Panel Connectors (J3/J4/J5): reference/front-panel-connectors.md
+      - GPIO Banks & SPI Map: reference/gpio-banks.md
+      - Bank Voltage Selector: reference/bank-voltage-selector.md
+      - Test Points: reference/test-points.md
+  - Other Boards:
+      - Front Panel PCB: other-boards/front-panel.md
