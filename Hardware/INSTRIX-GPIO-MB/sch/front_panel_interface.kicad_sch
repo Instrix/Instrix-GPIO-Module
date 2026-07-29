@@ -11,7 +11,7 @@
 		(comment 1 "Engineer: Afonso Muralha")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x18"
+		(symbol "Connector_Generic_MountingPin:Conn_01x18_MountingPin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -31,14 +31,15 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x18"
-				(at 0 -25.4 0)
+			(property "Value" "Conn_01x18_MountingPin"
+				(at 1.27 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -63,7 +64,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x18, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connectable mounting pin connector, single row, 01x18, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -85,7 +86,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -96,7 +97,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x18_1_1"
+			(symbol "Conn_01x18_MountingPin_1_1"
 				(rectangle
 					(start -1.27 21.59)
 					(end 1.27 -24.13)
@@ -304,6 +305,26 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -24.892) (xy 1.016 -24.892)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Mounting"
+					(at 0 -24.511 0)
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
 					)
 				)
 				(pin passive line
@@ -630,6 +651,24 @@
 						)
 					)
 				)
+				(pin passive line
+					(at 0 -27.94 90)
+					(length 3.048)
+					(name "MountPin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 			)
 			(embedded_fonts no)
 		)
@@ -913,11 +952,39 @@
 		)
 		(uuid "66a79c6b-0214-4ac5-ab58-18960eea3a97")
 	)
+	(text "FPC Cable: C54350122"
+		(exclude_from_sim no)
+		(at 133.2245 152.3546 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b4affd60-0c63-4e27-8daa-1b4ca6b4e974")
+	)
+	(junction
+		(at 193.04 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1001dc2e-a108-4440-9337-180cb1ccc38d")
+	)
 	(junction
 		(at 193.04 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3e44ffb3-7f38-424f-a704-afc25b3b5094")
+	)
+	(junction
+		(at 129.54 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae3f352b-f2ff-4a0d-a086-f1e82ee81f94")
+	)
+	(junction
+		(at 62.23 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec838a15-95da-4535-901e-3e99753bd503")
 	)
 	(bus_entry
 		(at 222.25 100.33)
@@ -1263,6 +1330,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 135.89) (xy 196.85 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00dbbb5e-7bdd-418c-980a-d148b4db43c1")
+	)
+	(wire
+		(pts
 			(xy 191.77 95.25) (xy 193.04 95.25)
 		)
 		(stroke
@@ -1270,6 +1347,16 @@
 			(type default)
 		)
 		(uuid "02891c96-3f6b-42e8-8a07-f4c83281bf4a")
+	)
+	(wire
+		(pts
+			(xy 129.54 137.16) (xy 133.35 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "058c19d6-adae-4fc0-928c-94c823074fb5")
 	)
 	(wire
 		(pts
@@ -1320,6 +1407,16 @@
 			(type default)
 		)
 		(uuid "0da7facb-a607-4740-99b1-fef62ca8ef90")
+	)
+	(wire
+		(pts
+			(xy 129.54 137.16) (xy 129.54 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0db35648-a7e6-417f-b623-a4f9788a648a")
 	)
 	(wire
 		(pts
@@ -1563,7 +1660,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 137.16) (xy 133.35 137.16)
+			(xy 128.27 137.16) (xy 129.54 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1603,7 +1700,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 135.89) (xy 196.85 135.89)
+			(xy 191.77 135.89) (xy 193.04 135.89)
 		)
 		(stroke
 			(width 0)
@@ -1683,6 +1780,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 143.51) (xy 55.88 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7428d42f-a491-46aa-b1b7-9768c8956065")
+	)
+	(wire
+		(pts
 			(xy 128.27 109.22) (xy 147.32 109.22)
 		)
 		(stroke
@@ -1700,6 +1807,16 @@
 			(type default)
 		)
 		(uuid "7ba66b93-19a3-48f0-86ad-cca1ac467452")
+	)
+	(wire
+		(pts
+			(xy 123.19 143.51) (xy 129.54 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ef9ec71-8898-419f-8687-daa83c983b48")
 	)
 	(wire
 		(pts
@@ -1750,6 +1867,16 @@
 			(type default)
 		)
 		(uuid "8d998947-518d-47bb-aace-51bb3eea8d31")
+	)
+	(wire
+		(pts
+			(xy 186.69 142.24) (xy 193.04 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "935172ac-2537-409b-96cc-387e0771f31e")
 	)
 	(bus
 		(pts
@@ -1853,6 +1980,16 @@
 	)
 	(wire
 		(pts
+			(xy 193.04 135.89) (xy 193.04 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9d51881-1b04-4546-9e9e-1c36afc7e919")
+	)
+	(wire
+		(pts
 			(xy 128.27 134.62) (xy 147.32 134.62)
 		)
 		(stroke
@@ -1870,6 +2007,16 @@
 			(type default)
 		)
 		(uuid "ae37b286-5e54-4e8c-a2ac-fb96e6d1c49c")
+	)
+	(wire
+		(pts
+			(xy 123.19 142.24) (xy 123.19 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b36916c5-3622-4c7f-9821-66a5f687edae")
 	)
 	(wire
 		(pts
@@ -1923,6 +2070,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 143.51) (xy 62.23 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7816ae4-6130-4cf2-a669-d61735c78a70")
+	)
+	(wire
+		(pts
 			(xy 128.27 106.68) (xy 147.32 106.68)
 		)
 		(stroke
@@ -1973,13 +2130,23 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 137.16) (xy 66.04 137.16)
+			(xy 60.96 137.16) (xy 62.23 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c72ac518-8352-4578-a99b-6094a07fcf31")
+	)
+	(wire
+		(pts
+			(xy 62.23 137.16) (xy 66.04 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7810f91-8678-4f90-87aa-2429eee6f381")
 	)
 	(wire
 		(pts
@@ -2211,6 +2378,16 @@
 		)
 		(uuid "ebb5e734-64f5-4716-9bac-f1c20b0801ba")
 	)
+	(wire
+		(pts
+			(xy 62.23 137.16) (xy 62.23 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee757b7c-5e22-4952-9263-a9c49734f4c5")
+	)
 	(bus
 		(pts
 			(xy 80.01 31.75) (xy 104.14 31.75)
@@ -2250,6 +2427,16 @@
 			(type default)
 		)
 		(uuid "f502179a-1667-4d2a-bf74-27fa8bbdd439")
+	)
+	(wire
+		(pts
+			(xy 186.69 140.97) (xy 186.69 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f55b0ba8-89fc-428f-a53e-a652874bfdf6")
 	)
 	(wire
 		(pts
@@ -3086,7 +3273,7 @@
 		(uuid "f4f5716e-f98c-4195-9931-13175dffb5c7")
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x18")
+		(lib_id "Connector_Generic_MountingPin:Conn_01x18_MountingPin")
 		(at 55.88 114.3 0)
 		(mirror y)
 		(unit 1)
@@ -3118,7 +3305,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Instrix_FPC:FPC-SMD_18P-P0.50_HDGC_0.5K-A-18PB"
 			(at 55.88 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3140,7 +3327,29 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x18, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x18, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 55.88 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "0.5K-A-18PB"
+			(at 55.88 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2914143"
 			(at 55.88 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3205,6 +3414,9 @@
 		(pin "15"
 			(uuid "a9a3aa10-8eb6-4b01-92df-47b0b235002f")
 		)
+		(pin "MP"
+			(uuid "4f08e578-0971-47b0-9e0b-bc5b4c0df9ab")
+		)
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/b827d6b8-30ba-4901-a10c-b65a483e2025"
@@ -3215,7 +3427,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x18")
+		(lib_id "Connector_Generic_MountingPin:Conn_01x18_MountingPin")
 		(at 123.19 114.3 0)
 		(mirror y)
 		(unit 1)
@@ -3247,7 +3459,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Instrix_FPC:FPC-SMD_18P-P0.50_HDGC_0.5K-A-18PB"
 			(at 123.19 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3269,7 +3481,29 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x18, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x18, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 123.19 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "0.5K-A-18PB"
+			(at 123.19 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2914143"
 			(at 123.19 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3333,6 +3567,9 @@
 		)
 		(pin "15"
 			(uuid "0780ea78-ff08-45e9-bfe6-2ed08fd543fe")
+		)
+		(pin "MP"
+			(uuid "54e91399-2a27-4fb5-a9dc-d67a97b2a578")
 		)
 		(instances
 			(project "INSTRIX-GPIO-MB"
@@ -3889,7 +4126,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x18")
+		(lib_id "Connector_Generic_MountingPin:Conn_01x18_MountingPin")
 		(at 186.69 113.03 0)
 		(mirror y)
 		(unit 1)
@@ -3921,7 +4158,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Instrix_FPC:FPC-SMD_18P-P0.50_HDGC_0.5K-A-18PB"
 			(at 186.69 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3943,7 +4180,29 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x18, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x18, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 186.69 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "0.5K-A-18PB"
+			(at 186.69 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2914143"
 			(at 186.69 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -4007,6 +4266,9 @@
 		)
 		(pin "15"
 			(uuid "e3b9d38d-2710-48e5-af98-cfccd5575cba")
+		)
+		(pin "MP"
+			(uuid "02d51827-9c95-4942-98dc-314b071bcf0f")
 		)
 		(instances
 			(project "INSTRIX-GPIO-MB"

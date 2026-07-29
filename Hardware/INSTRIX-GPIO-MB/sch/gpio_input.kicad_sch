@@ -8916,7 +8916,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
 			(at 135.89 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8949,7 +8949,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27643"
+		(property "LCSC" "C458788"
 			(at 156.21 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -8960,7 +8960,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "SN74LVC8T245PWR"
+		(property "MANUFACTURER_PART_NUMBER" "74LVC8T245PW,118"
 			(at 156.21 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -9822,7 +9822,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
 			(at 135.89 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -9855,7 +9855,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C27643"
+		(property "LCSC" "C458788"
 			(at 156.21 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9866,7 +9866,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "SN74LVC8T245PWR"
+		(property "MANUFACTURER_PART_NUMBER" "74LVC8T245PW,118"
 			(at 156.21 57.15 0)
 			(hide yes)
 			(show_name no)

@@ -6349,7 +6349,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Instrix_Diode:SMB_L4.6-W3.6-LS5.3-RD"
 			(at 182.88 35.56 0)
 			(hide yes)
 			(show_name no)

@@ -8679,7 +8679,7 @@
 				)
 			)
 		)
-		(property "Value" "FerriteBead_Small"
+		(property "Value" "0"
 			(at 63.4619 35.56 90)
 			(hide yes)
 			(show_name no)
@@ -8712,7 +8712,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite bead, small symbol"
+		(property "Description" "0 Ohm 0805 1% jumper resistor"
 			(at 63.5 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8723,7 +8723,18 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "LCSC" "C100045"
+			(at 63.5 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0805FR-070RL"
 			(at 63.5 39.37 90)
 			(hide yes)
 			(show_name no)
