@@ -6,6 +6,8 @@ on:
     paths:
       - docs/**
       - mkdocs.yml
+      - kibot.yaml
+      - Hardware/INSTRIX-GPIO-MB/**
       - .github/workflows/docs.yml
   workflow_dispatch:
 
@@ -23,6 +25,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history — KiRi's diff viewer needs to see past commits
+
+      - name: Generate schematic/PCB viewer + diff (KiBot)
+        uses: INTI-CMNB/KiBot@v2_k9
+        with:
+          config: kibot.yaml
+          dir: docs/kibot
+          schema: Hardware/INSTRIX-GPIO-MB/INSTRIX-GPIO-MB.kicad_sch
+          board: Hardware/INSTRIX-GPIO-MB/INSTRIX-GPIO-MB.kicad_pcb
 
       - uses: actions/setup-python@v5
         with:
@@ -30,9 +42,6 @@ jobs:
 
       - name: Install MkDocs Material
         run: pip install -r docs/requirements.txt
-
-      - name: Stage KiCad files for schematic/PCB viewer
-        run: ./scripts/stage-hardware-viewer.sh
 
       - name: Build site
         run: mkdocs build --strict --site-dir _site
