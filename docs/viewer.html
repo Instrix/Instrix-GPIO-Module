@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>INSTRIX GPIO Module — Schematic & PCB Viewer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="module" src="https://kicanvas.org/kicanvas/kicanvas.js"></script>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; }
+  body { display: flex; flex-direction: column; font-family: system-ui, sans-serif; }
+  header {
+    flex: 0 0 auto;
+    padding: 0.5rem 1rem;
+    background: #1a1a2e;
+    color: #eee;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.9rem;
+  }
+  header a { color: #9ecbff; text-decoration: none; }
+  header a:hover { text-decoration: underline; }
+  header strong { font-weight: 600; }
+  kicanvas-embed { flex: 1 1 auto; display: block; width: 100%; }
+</style>
+</head>
+<body>
+<header>
+  <a href="reference/schematic-viewer/">&larr; Back to docs</a>
+  <strong>INSTRIX GPIO Module</strong> — live schematic &amp; PCB viewer
+  <a href="kibot/diff/index.html" style="margin-left:auto">Open history diff instead &rarr;</a>
+</header>
+<kicanvas-embed controls="full">
+    <kicanvas-source src="hardware/gpio-module/INSTRIX-GPIO-MB.kicad_pro"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/INSTRIX-GPIO-MB.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/INSTRIX-GPIO-MB.kicad_pcb"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/backpanel.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/front_panel_interface.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/gpio_input.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/gpio_output.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/mcu.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/power.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/sch/bk_voltage_selector.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/sch/input_line_drivers.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/sch/input_protection.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/sch/mcu_power.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/sch/mcu_sys.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/sch/output_protection.kicad_sch"></kicanvas-source>
+    <kicanvas-source src="hardware/gpio-module/sch/sch/sch/line_driver_expander.kicad_sch"></kicanvas-source>
+</kicanvas-embed>
+</body>
+</html>
