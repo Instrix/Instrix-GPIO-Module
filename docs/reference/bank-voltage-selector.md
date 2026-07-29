@@ -17,8 +17,7 @@ Each of the 4 GPIO banks has its own instance of this circuit (`bk_voltage_selec
 | `ON_1` / `ON_2` / `ON_3` | Enable for U10/U11/U12 respectively — only one should be driven active at a time to select 5V, 3.3V, or 1.8V for that bank |
 | `FAULT_1` / `FAULT_2` / `FAULT_3` | Open-drain fault flag from U10/U11/U12 (overcurrent/thermal on that switch) |
 
-!!! note "What drives ON_1/2/3 not yet traced"
-    Confirmed the enable/fault signal pattern and the VIN-to-rail mapping directly from the schematic. What drives `ON_1/2/3` (MCU GPIO directly, or through one of the SPI expanders) hasn't been traced yet — each instance has 10kΩ pull resistors (R39/R40/R41 pattern) on these lines, consistent with either an active-high MCU drive or a default-off pulldown, but which wasn't confirmed here.
+`ON_1/2/3` on each bank is driven directly by a dedicated MCU GPIO pin (one per candidate voltage per bank, 12 pins total) — no expander in the path. Full pin list: [MCU Pin Map](mcu-pinout.md#bank-voltage-select).
 
 ## Test points
 

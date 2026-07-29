@@ -18,13 +18,13 @@ outputs:
     options:
       format: SVG
       pages:
-        - name: Top
+        - page_id: Top
           layers:
             - F.Cu
             - F.Silkscreen
             - F.Mask
             - Edge.Cuts
-        - name: Bottom
+        - page_id: Bottom
           layers:
             - B.Cu
             - B.Silkscreen

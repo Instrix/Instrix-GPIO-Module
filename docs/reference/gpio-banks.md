@@ -60,5 +60,4 @@ Each input bank has its **own, separate** MCP23S17 dedicated to the sourcing/sin
 
 No interrupt lines on these two — they're write-only control (firmware sets the bias mode, doesn't need to be told about it changing).
 
-!!! note "MCU-side pin/peripheral assignment not yet traced"
-    This page covers the expander/translator side of each SPI bus. Which physical MCU SPI peripheral and GPIO pins each of these four buses (`SPI_BK0_1`, `SPI_BK2_3`, `SPI_DRV_BK2`, `SPI_DRV_BK3`) lands on hasn't been traced yet — check `sch/mcu.kicad_sch` / `sch/sch/mcu_sys.kicad_sch` directly if you need that for firmware bring-up.
+MCU-side pin mapping (which physical SPI peripheral, which GPIO pins, chip-select assignment) is in [MCU Pin Map](mcu-pinout.md) — all four buses above share a single physical SPI peripheral (SPI1), distinguished only by chip select.

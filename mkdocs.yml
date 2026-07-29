@@ -61,6 +61,7 @@ nav:
       - Front Panel Connectors (J3/J4/J5): reference/front-panel-connectors.md
       - GPIO Banks & SPI Map: reference/gpio-banks.md
       - Bank Voltage Selector: reference/bank-voltage-selector.md
+      - MCU Pin Map: reference/mcu-pinout.md
       - Test Points: reference/test-points.md
       - Schematic & PCB Viewer: reference/schematic-viewer.md
   - Other Boards:
