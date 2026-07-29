@@ -1,5 +1,3 @@
-<script type="module" src="https://kicanvas.org/kicanvas/kicanvas.js"></script>
-
 <style>
 kicanvas-embed { display: block; height: 80vh; margin: 1rem 0; }
 </style>

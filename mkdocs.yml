@@ -33,6 +33,9 @@ theme:
     - search.suggest
     - search.highlight
 
+extra_javascript:
+  - assets/js/kicanvas-loader.js
+
 markdown_extensions:
   - admonition
   - attr_list
