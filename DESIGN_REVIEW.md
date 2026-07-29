@@ -6,7 +6,18 @@ Method: netlist/component data pulled via KiCad's own connectivity engine (not t
 
 ---
 
-## 1. CRITICAL — No series impedance between field pin and clamp diodes (input AND output)
+## 1. CRITICAL — No series impedance between field pin and clamp diodes (input AND output) — FIXED
+
+**Status: fixed.** One 1k 0402 series resistor (Yageo RC0402FR-071KL, LCSC C106235) now sits between the connector-side wire and the clamp-diode node on all 32 channels — this is a relocation, not an addition: the original R76-83 (1k, input) / R23-30 (220R, output) resistors, which sat on the wrong side of the clamp node (protecting only the buffer/driver IC, not the diodes — see discussion below), were removed, and the diode junction is now wired straight through to the buffer/driver IC.
+
+- `sch/sch/input_protection.kicad_sch`: R500-R507 (BK2 instance) / R508-R515 (BK3 instance), one per channel, between the `CH_INPUT_x` hierarchical bus label and the D5x/D5x/D6x clamp junction. R76-83 removed.
+- `sch/sch/output_protection.kicad_sch`: R600-R607 (BK0 instance) / R608-R615 (BK1 instance), between the `CH_OUTPUT_x` hierarchical bus label and the D2-D9/D10-D17/D18-D25 clamp junction. R23-30 removed.
+
+**Why one resistor suffices:** the clamp diodes are shunt elements (to GND/BANK_VOLTAGE), not series elements. A single resistor placed between the connector and the diode/buffer junction node limits current on *both* paths through that node — the fault path (junction → diode → GND) and the signal path (junction → buffer/driver) — since both loops share the same series element. A second resistor on the buffer-only side, as the original design had it, carries no fault current at all (the diode-to-GND loop doesn't route through it) and was pure dead weight.
+
+Verified via `list_schematic_nets` (diode junction now merges with the buffer/driver pin into one net, confirmed for output; for input, confirmed via `get_schematic_pin_locations` that U25's input pin is on that same merged net — its output pin is a separate node created by the buffer itself, unaffected by this change) and `run_erc` (full-hierarchy ERC unchanged at 59 violations before/after — no regressions introduced).
+
+
 
 Traced topology:
 

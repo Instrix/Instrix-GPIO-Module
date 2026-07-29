@@ -1319,16 +1319,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 144.78) (xy 167.64 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "098cb8ca-4ed7-4498-93ef-55b31dc9d043")
-	)
-	(wire
-		(pts
 			(xy 67.31 186.69) (xy 67.31 187.96)
 		)
 		(stroke
@@ -1379,16 +1369,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 95.25) (xy 167.64 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13796d3b-20f9-433a-b731-551b26d22b04")
-	)
-	(wire
-		(pts
 			(xy 74.93 105.41) (xy 82.55 105.41)
 		)
 		(stroke
@@ -1429,7 +1409,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 161.29) (xy 135.89 161.29)
+			(xy 116.84 161.29) (xy 167.64 161.29)
 		)
 		(stroke
 			(width 0)
@@ -1469,7 +1449,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 111.76) (xy 82.55 111.76)
+			(xy 66.04 111.76) (xy 82.55 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1479,7 +1459,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 78.74) (xy 135.89 78.74)
+			(xy 109.22 78.74) (xy 167.64 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1539,7 +1519,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 95.25) (xy 135.89 95.25)
+			(xy 116.84 95.25) (xy 167.64 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1609,6 +1589,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 177.8) (xy 60.96 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4558e508-2330-42cc-9ef9-c0fe61f20561")
+	)
+	(wire
+		(pts
 			(xy 82.55 161.29) (xy 116.84 161.29)
 		)
 		(stroke
@@ -1669,16 +1659,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 111.76) (xy 167.64 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d931467-0946-4c6b-a589-f731e6746093")
-	)
-	(wire
-		(pts
 			(xy 74.93 187.96) (xy 82.55 187.96)
 		)
 		(stroke
@@ -1689,7 +1669,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 111.76) (xy 135.89 111.76)
+			(xy 109.22 111.76) (xy 167.64 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1726,6 +1706,16 @@
 			(type default)
 		)
 		(uuid "6f70e94c-024e-41ca-9c9f-60966ef1e38d")
+	)
+	(wire
+		(pts
+			(xy 45.72 111.76) (xy 60.96 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73568311-e40c-406d-96bc-be3b91bfe55f")
 	)
 	(wire
 		(pts
@@ -1769,7 +1759,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 194.31) (xy 67.31 194.31)
+			(xy 66.04 194.31) (xy 67.31 194.31)
 		)
 		(stroke
 			(width 0)
@@ -1779,7 +1769,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 177.8) (xy 82.55 177.8)
+			(xy 66.04 177.8) (xy 82.55 177.8)
 		)
 		(stroke
 			(width 0)
@@ -1809,7 +1799,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 78.74) (xy 82.55 78.74)
+			(xy 66.04 78.74) (xy 82.55 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1819,13 +1809,13 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 78.74) (xy 167.64 78.74)
+			(xy 45.72 161.29) (xy 60.96 161.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "836b237b-6579-4969-af7e-6ca42b1efd3c")
+		(uuid "831a59d6-08d0-4eed-b310-cca7d41dcc50")
 	)
 	(wire
 		(pts
@@ -1949,7 +1939,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 177.8) (xy 135.89 177.8)
+			(xy 109.22 177.8) (xy 167.64 177.8)
 		)
 		(stroke
 			(width 0)
@@ -1959,7 +1949,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 194.31) (xy 135.89 194.31)
+			(xy 116.84 194.31) (xy 167.64 194.31)
 		)
 		(stroke
 			(width 0)
@@ -1986,6 +1976,16 @@
 			(type default)
 		)
 		(uuid "9faf516c-96fe-43b8-9f6c-28f9a2596cbc")
+	)
+	(wire
+		(pts
+			(xy 45.72 144.78) (xy 60.96 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a10b0c76-6e8f-44f7-88c2-92b476fff83e")
 	)
 	(wire
 		(pts
@@ -2029,7 +2029,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 144.78) (xy 135.89 144.78)
+			(xy 109.22 144.78) (xy 167.64 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2049,7 +2049,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 161.29) (xy 67.31 161.29)
+			(xy 66.04 161.29) (xy 67.31 161.29)
 		)
 		(stroke
 			(width 0)
@@ -2096,16 +2096,6 @@
 			(type default)
 		)
 		(uuid "b38d8e62-0341-41cb-9ff8-0186215e0401")
-	)
-	(wire
-		(pts
-			(xy 140.97 194.31) (xy 167.64 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b64f2682-7467-477f-bb1d-7e6c8998cf72")
 	)
 	(wire
 		(pts
@@ -2189,23 +2179,33 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 128.27) (xy 167.64 128.27)
+			(xy 45.72 78.74) (xy 60.96 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cd856692-5a78-40cd-be6c-13965723e984")
+		(uuid "c993708e-7a1b-4ebc-b93d-29dd1f610c1e")
 	)
 	(wire
 		(pts
-			(xy 140.97 161.29) (xy 167.64 161.29)
+			(xy 45.72 194.31) (xy 60.96 194.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d16b4785-4f80-4db9-aec2-bef995047f7d")
+		(uuid "cc7e2733-e1cf-4263-92b2-30925daf5137")
+	)
+	(wire
+		(pts
+			(xy 45.72 95.25) (xy 60.96 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d502d535-c51a-461e-abac-eeb593ef44e7")
 	)
 	(bus
 		(pts
@@ -2319,7 +2319,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 95.25) (xy 67.31 95.25)
+			(xy 66.04 95.25) (xy 67.31 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2379,13 +2379,23 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 128.27) (xy 67.31 128.27)
+			(xy 66.04 128.27) (xy 67.31 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f147e38d-fac6-45e4-96fa-1cb24922792a")
+	)
+	(wire
+		(pts
+			(xy 45.72 128.27) (xy 60.96 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4d2ab9b-4dc9-4469-97f8-d763d426128d")
 	)
 	(wire
 		(pts
@@ -2409,16 +2419,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 177.8) (xy 167.64 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6a4fbf8-8213-4012-8000-185c62003976")
-	)
-	(wire
-		(pts
 			(xy 67.31 177.8) (xy 67.31 179.07)
 		)
 		(stroke
@@ -2439,7 +2439,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 128.27) (xy 135.89 128.27)
+			(xy 116.84 128.27) (xy 167.64 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2449,7 +2449,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 144.78) (xy 82.55 144.78)
+			(xy 66.04 144.78) (xy 82.55 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2761,124 +2761,6 @@
 		(uuid "ba049971-0b8f-4399-be89-ab7c5c6b454a")
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 138.43 111.76 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "062fa2bb-91ab-423b-8c3a-95b3c43fbb92")
-		(property "Reference" "R25"
-			(at 139.954 109.982 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220"
-			(at 133.604 109.982 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 138.43 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 138.43 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 138.43 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07220RL"
-			(at 138.43 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C112291"
-			(at 138.43 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fb5c3986-7133-4592-8549-ebd9dac889aa")
-		)
-		(pin "1"
-			(uuid "9098b1ee-457b-45ac-a793-5d7263ac4a15")
-		)
-		(instances
-			(project "INSTRIX-GPIO-MB"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "R25")
-					(unit 1)
-				)
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "R33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 74.93 204.47 0)
 		(unit 1)
@@ -2890,7 +2772,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f900c59-a6ec-4346-8403-9aad5fc18700")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR0114"
 			(at 74.93 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -2950,11 +2832,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0108")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0124")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -3410,7 +3292,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18962201-da50-4986-9f14-f2adfba67cbb")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR0110"
 			(at 74.93 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -3470,11 +3352,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0104")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0120")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -3492,7 +3374,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1af68763-907d-42b3-9181-6ccec5238d7c")
-		(property "Reference" "#PWR0109"
+		(property "Reference" "#PWR0115"
 			(at 104.14 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3552,11 +3434,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0109")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0125")
+					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -3685,7 +3567,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "26381226-d31c-4f61-b526-3c14f305d04a")
-		(property "Reference" "#PWR0111"
+		(property "Reference" "#PWR0117"
 			(at 104.14 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -3745,11 +3627,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0111")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0127")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -3767,7 +3649,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c180d85-d1bd-4d15-a0e0-17907ea6a862")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR0109"
 			(at 74.93 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3827,11 +3709,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0103")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0119")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -3949,6 +3831,242 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 63.5 144.78 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3928173f-e4db-4e96-b56a-23e69a23f075")
+		(property "Reference" "R27"
+			(at 65.024 143.002 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 58.674 143.002 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 63.5 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 63.5 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+			(at 63.5 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C106235"
+			(at 63.5 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b4d4240f-bf27-41d7-b233-c83239149f1e")
+		)
+		(pin "1"
+			(uuid "a91cc79c-6b88-491c-86ec-ae18a612571d")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
+					(reference "R27")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 63.5 177.8 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3cbe1b91-3765-4ac6-a029-b8d9992d82cd")
+		(property "Reference" "R29"
+			(at 65.024 176.022 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 58.674 176.022 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 63.5 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 63.5 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+			(at 63.5 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C106235"
+			(at 63.5 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4a010eee-645b-493a-8884-4f34a360e276")
+		)
+		(pin "1"
+			(uuid "90680dc4-19ed-4941-9ba0-0d0c37d23836")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
+					(reference "R29")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
+					(reference "R37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 104.14 120.65 0)
 		(unit 1)
@@ -3960,7 +4078,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40742f43-40c5-4a8c-9b36-2107c47b1fc8")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR0116"
 			(at 104.14 127 0)
 			(hide yes)
 			(show_name no)
@@ -4020,11 +4138,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0110")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0126")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -4032,7 +4150,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 138.43 194.31 270)
+		(at 63.5 128.27 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -4041,9 +4159,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "559061cb-4070-44ca-bfbb-c81647e7fcc5")
-		(property "Reference" "R30"
-			(at 139.954 192.532 90)
+		(uuid "57788a77-29fb-4d83-a52e-70e7e7810500")
+		(property "Reference" "R26"
+			(at 65.024 126.492 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4053,8 +4171,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220"
-			(at 133.604 192.532 90)
+		(property "Value" "1k"
+			(at 58.674 126.492 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4065,7 +4183,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 138.43 194.31 0)
+			(at 63.5 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4076,7 +4194,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 194.31 0)
+			(at 63.5 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4087,7 +4205,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 138.43 194.31 0)
+			(at 63.5 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4098,7 +4216,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 138.43 194.31 0)
+			(at 63.5 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4107,8 +4225,8 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07220RL"
-			(at 138.43 194.31 0)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+			(at 63.5 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4118,8 +4236,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C112291"
-			(at 138.43 194.31 0)
+		(property "LCSC" "C106235"
+			(at 63.5 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4130,19 +4248,19 @@
 			)
 		)
 		(pin "2"
-			(uuid "0678c25b-7a92-424b-b043-560d7c15b28c")
+			(uuid "63889382-5dfb-41dd-8ee0-bd9ad9df50e6")
 		)
 		(pin "1"
-			(uuid "94ce1a02-3926-419c-89a9-08d92fa28be0")
+			(uuid "3867d31e-9c44-42a4-8f95-5ec5e4e8681f")
 		)
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "R30")
+					(reference "R26")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "R38")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -4268,7 +4386,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5baa5443-1e93-4e85-bcf6-375d4ee05a47")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR0111"
 			(at 74.93 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -4328,11 +4446,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0105")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0121")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -4458,7 +4576,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "652581e4-f581-4341-8b8f-0c9c2a08ab57")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0107"
 			(at 74.93 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4518,11 +4636,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0101")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0117")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -4748,124 +4866,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 138.43 128.27 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6ae67587-528d-47c6-b496-c94d1be14910")
-		(property "Reference" "R26"
-			(at 139.954 126.492 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220"
-			(at 133.604 126.492 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 138.43 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 138.43 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 138.43 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07220RL"
-			(at 138.43 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C112291"
-			(at 138.43 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "813594af-cea6-466e-8f2c-193ee3c52347")
-		)
-		(pin "1"
-			(uuid "8c90a030-0ebb-482e-a9e8-4f6d78e95507")
-		)
-		(instances
-			(project "INSTRIX-GPIO-MB"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "R26")
-					(unit 1)
-				)
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "R34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 67.31 133.35 270)
 		(unit 1)
@@ -4975,7 +4975,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 138.43 78.74 270)
+		(at 63.5 78.74 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -4984,9 +4984,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "773c7c59-3e22-45f4-829d-5b1130a2c886")
+		(uuid "719f724a-846b-49db-a5e7-8fcc6bfc8cc0")
 		(property "Reference" "R23"
-			(at 139.954 76.962 90)
+			(at 65.024 76.962 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4996,8 +4996,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220"
-			(at 133.604 76.962 90)
+		(property "Value" "1k"
+			(at 58.674 76.962 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5008,7 +5008,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 138.43 78.74 0)
+			(at 63.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5019,7 +5019,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 78.74 0)
+			(at 63.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5030,7 +5030,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 138.43 78.74 0)
+			(at 63.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5041,7 +5041,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 138.43 78.74 0)
+			(at 63.5 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5050,8 +5050,8 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07220RL"
-			(at 138.43 78.74 0)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+			(at 63.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5061,8 +5061,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C112291"
-			(at 138.43 78.74 0)
+		(property "LCSC" "C106235"
+			(at 63.5 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5073,10 +5073,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "3fe65d6b-e2e2-4274-8c03-26e439546638")
+			(uuid "655daaa5-7df7-49a7-8e2c-98e235fa42c8")
 		)
 		(pin "1"
-			(uuid "24b238a4-aba9-41bc-9d96-99d1dcaa1144")
+			(uuid "dbb569dd-2c98-4869-b71d-2a728d0ee6e0")
 		)
 		(instances
 			(project "INSTRIX-GPIO-MB"
@@ -5086,6 +5086,124 @@
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
 					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 63.5 194.31 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "778f14d8-f8be-4642-9399-817f9f0849f4")
+		(property "Reference" "R30"
+			(at 65.024 192.532 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 58.674 192.532 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 63.5 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 63.5 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+			(at 63.5 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C106235"
+			(at 63.5 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a27c5c77-3e14-4785-b04e-88c24cc08c92")
+		)
+		(pin "1"
+			(uuid "174ecb4d-8442-4254-8e82-aafbd9726fef")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
+					(reference "R30")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -5200,124 +5318,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 138.43 161.29 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "822cb0fc-2e5b-450c-b231-7547bb4344e7")
-		(property "Reference" "R28"
-			(at 139.954 159.512 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220"
-			(at 133.604 159.512 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 138.43 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 138.43 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 138.43 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07220RL"
-			(at 138.43 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C112291"
-			(at 138.43 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9754bdc3-c81b-4cdd-b794-10ad8f70d016")
-		)
-		(pin "1"
-			(uuid "fdda195f-72d5-4aa1-9747-c2e186e88911")
-		)
-		(instances
-			(project "INSTRIX-GPIO-MB"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "R28")
-					(unit 1)
-				)
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "R36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D_TVS")
 		(at 82.55 83.82 90)
 		(unit 1)
@@ -5420,6 +5420,124 @@
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
 					(reference "D34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 63.5 111.76 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8bfa9285-68c6-4f24-8b6f-ee2ac1b0cd18")
+		(property "Reference" "R25"
+			(at 65.024 109.982 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 58.674 109.982 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 63.5 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 63.5 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+			(at 63.5 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C106235"
+			(at 63.5 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7b0ea064-d546-4297-83aa-67c2e22a4762")
+		)
+		(pin "1"
+			(uuid "abe459aa-8eb6-445e-80e6-bbe77e55134f")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
+					(reference "R25")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -5756,124 +5874,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 138.43 144.78 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a47ca154-2363-4974-b121-7a21680fbaea")
-		(property "Reference" "R27"
-			(at 139.954 143.002 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220"
-			(at 133.604 143.002 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 138.43 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 138.43 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 138.43 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07220RL"
-			(at 138.43 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C112291"
-			(at 138.43 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c8de85fc-5ee8-42f2-9a54-6e6ca232b1ed")
-		)
-		(pin "1"
-			(uuid "f95689ed-7686-46bd-a10e-eb0cab9f991d")
-		)
-		(instances
-			(project "INSTRIX-GPIO-MB"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "R27")
-					(unit 1)
-				)
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "R35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 67.31 182.88 270)
 		(unit 1)
@@ -6104,7 +6104,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b9dea7e9-4a64-475a-b9a4-0c3fb14d990c")
-		(property "Reference" "#PWR0114"
+		(property "Reference" "#PWR0120"
 			(at 111.76 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -6164,11 +6164,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0114")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0130")
+					(reference "#PWR0136")
 					(unit 1)
 				)
 			)
@@ -6283,124 +6283,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 138.43 95.25 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bb452e4c-1bb7-4aa0-a215-15da4d01e2c0")
-		(property "Reference" "R24"
-			(at 139.954 93.472 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220"
-			(at 133.604 93.472 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 138.43 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 138.43 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 138.43 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07220RL"
-			(at 138.43 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C112291"
-			(at 138.43 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "390b0fb9-10b0-4532-bb83-d6eb842c969e")
-		)
-		(pin "1"
-			(uuid "25b2ef1c-1c1f-4071-a85d-b157dc9d5ac3")
-		)
-		(instances
-			(project "INSTRIX-GPIO-MB"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "R24")
-					(unit 1)
-				)
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "R32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 67.31 149.86 270)
 		(unit 1)
@@ -6503,6 +6385,124 @@
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
 					(reference "D30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 63.5 95.25 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c754ebf8-bcd6-430c-9036-4fe7b9a54af4")
+		(property "Reference" "R24"
+			(at 65.024 93.472 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 58.674 93.472 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 63.5 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 63.5 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 63.5 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+			(at 63.5 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C106235"
+			(at 63.5 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e856f5ed-6c43-4210-93db-f61083fdcbe8")
+		)
+		(pin "1"
+			(uuid "53562c83-53c1-44fe-9a66-cce03d38c77f")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
+					(reference "R24")
+					(unit 1)
+				)
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -6628,7 +6628,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cdbb94ab-3efe-4fe6-92b9-2299c0261761")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR0118"
 			(at 104.14 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -6688,11 +6688,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0112")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0128")
+					(reference "#PWR0134")
 					(unit 1)
 				)
 			)
@@ -6700,7 +6700,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 138.43 177.8 270)
+		(at 63.5 161.29 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6709,9 +6709,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e4999809-1b5a-451e-8ab6-1c5536fd1273")
-		(property "Reference" "R29"
-			(at 139.954 176.022 90)
+		(uuid "d4d79c05-9312-4fcc-9a94-75682948d731")
+		(property "Reference" "R28"
+			(at 65.024 159.512 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6721,8 +6721,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220"
-			(at 133.604 176.022 90)
+		(property "Value" "1k"
+			(at 58.674 159.512 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6733,7 +6733,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 138.43 177.8 0)
+			(at 63.5 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6744,7 +6744,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 177.8 0)
+			(at 63.5 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6755,7 +6755,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 138.43 177.8 0)
+			(at 63.5 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6766,7 +6766,7 @@
 			)
 		)
 		(property "Tolerance" "1%"
-			(at 138.43 177.8 0)
+			(at 63.5 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6775,8 +6775,8 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-07220RL"
-			(at 138.43 177.8 0)
+		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+			(at 63.5 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6786,8 +6786,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C112291"
-			(at 138.43 177.8 0)
+		(property "LCSC" "C106235"
+			(at 63.5 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6798,19 +6798,19 @@
 			)
 		)
 		(pin "2"
-			(uuid "437c8c5b-f84c-4849-bcea-333c574c0b88")
+			(uuid "45334fa0-3ab1-4821-8dbb-ce6a3539effe")
 		)
 		(pin "1"
-			(uuid "3a11fb7c-d954-4441-bb65-ab2be208ba80")
+			(uuid "a5f205ac-5a37-4d4f-9425-cb32921ad235")
 		)
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "R29")
+					(reference "R28")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "R37")
+					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -6828,7 +6828,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "efff031e-787c-4c62-b66a-83e3ae5124ab")
-		(property "Reference" "#PWR0113"
+		(property "Reference" "#PWR0119"
 			(at 111.76 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -6888,11 +6888,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0113")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0129")
+					(reference "#PWR0135")
 					(unit 1)
 				)
 			)
@@ -7126,7 +7126,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8b9730e-f876-4c95-822f-3f7af65d7b97")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR0112"
 			(at 74.93 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7186,11 +7186,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0106")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0122")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -7316,7 +7316,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fbbdea4a-67df-4c56-a3b7-9358454bac9b")
-		(property "Reference" "#PWR0115"
+		(property "Reference" "#PWR0121"
 			(at 111.76 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -7376,11 +7376,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0115")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0131")
+					(reference "#PWR0137")
 					(unit 1)
 				)
 			)
@@ -7398,7 +7398,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd516e43-74b3-43e2-b92f-3dd803fc92e0")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR0113"
 			(at 74.93 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -7458,11 +7458,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0107")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0123")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -7480,7 +7480,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe58c09c-a977-47cd-934a-fa3605deb641")
-		(property "Reference" "#PWR0116"
+		(property "Reference" "#PWR0122"
 			(at 111.76 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -7540,11 +7540,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0116")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0132")
+					(reference "#PWR0138")
 					(unit 1)
 				)
 			)
@@ -7562,7 +7562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff749d75-af3c-4003-834c-94f9ed57480c")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR0108"
 			(at 74.93 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7622,11 +7622,11 @@
 		(instances
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/691396ee-8ea0-474e-996c-4bca0a2a34dc"
-					(reference "#PWR0102")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/db18cbe9-8348-4edc-86c6-f99a72475548/9e02bc1d-962b-42cb-906e-b871ee6f894a"
-					(reference "#PWR0118")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
