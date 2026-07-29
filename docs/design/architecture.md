@@ -21,8 +21,8 @@ INSTRIX-GPIO-MB (top sheet)
 
 Each of the four GPIO banks (0, 1, 2, 3) has 8 channels, for 32 channels total. Banks 0/1 are outputs, banks 2/3 are inputs. The "Input Line Drivers", "Input/Output Protection", and "Bank Voltage Selector" sub-sheets are single schematic files instantiated twice each (once per bank in a pair), so a fix or change made in one of those files applies to both banks that share it.
 
-!!! note "Known stale sheet"
-    `sch/gpio.kicad_sch` is not referenced anywhere in the sheet hierarchy above — it's an orphaned draft containing a duplicate GPIO bank design that was never wired into the actual board. Don't edit it expecting it to affect the built board.
+!!! note "Known stale sheets"
+    `sch/gpio.kicad_sch` and `sch/ethernet_phy.kicad_sch` are not referenced anywhere in the sheet hierarchy above — they're orphaned drafts (the former a duplicate GPIO bank design) that were never wired into the actual board. Don't edit them expecting it to affect the built board. They're excluded from the [schematic viewer](../reference/schematic-viewer.md) for the same reason.
 
 ## Signal path, per channel
 

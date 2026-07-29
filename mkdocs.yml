@@ -62,5 +62,6 @@ nav:
       - GPIO Banks & SPI Map: reference/gpio-banks.md
       - Bank Voltage Selector: reference/bank-voltage-selector.md
       - Test Points: reference/test-points.md
+      - Schematic & PCB Viewer: reference/schematic-viewer.md
   - Other Boards:
       - Front Panel PCB: other-boards/front-panel.md
