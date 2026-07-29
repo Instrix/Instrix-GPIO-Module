@@ -10,8 +10,9 @@ This section is for firmware written to run on this board. It documents connecto
 | GPIO channels | 32 total: 16 input (banks 2, 3), 16 output (banks 0, 1), 8 channels/bank |
 | Bank logic level | Independently selectable per bank: 1.8V / 3.3V / 5V |
 | Debug | SWD via backplane connector J1 |
-| GPIO I/O expansion | MCP23S17 over SPI, one (or one shared) per bank — see [GPIO Banks & SPI Map](gpio-banks.md) |
+| GPIO I/O expansion | MCP23S17 over SPI: U9 (banks 0+1 shared), U18 (banks 2+3 shared), plus U33/U34 for the input banks' pull-up/pull-down bias control — see [GPIO Banks & SPI Map](gpio-banks.md) |
 | Field-side connectors | J3 (output, to front panel PCB), J4 (input, to front panel PCB) — FPC 18-pin |
+| Backplane connector | J1, DIN 41612 — 24V power, Ethernet, SWD, reset (no GPIO channels) — see [Backplane Connector](backplane-connector.md) |
 
 ## Pages in this section
 
