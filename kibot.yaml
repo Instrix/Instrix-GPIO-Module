@@ -1,45 +1,15 @@
 kibot:
   version: 1
 
-# Viewer + diff outputs only, for the docs site. No gerbers/drill/fab outputs here yet —
-# add those as separate outputs (and a separate, gated workflow) when we're ready for that.
+# Only the git-history diff viewer — this is the one thing KiCanvas can't do.
+# Live/current-state viewing is handled by KiCanvas directly (see
+# docs/reference/schematic-viewer.md), not by KiBot. No gerbers/drill/fab outputs
+# here yet — add those as separate outputs (and a separate, gated workflow) when
+# we're ready for that.
 outputs:
-  - name: schematic_svg
-    comment: 'Full schematic hierarchy as SVG, one file per sheet'
-    type: svg_sch_print
-    dir: schematic
-    category: [Schematic, docs]
-
-  - name: pcb_view
-    comment: 'PCB top/bottom view as SVG, for browsing (not for fab)'
-    type: pcb_print
-    dir: pcb
-    category: [PCB, docs]
-    options:
-      format: SVG
-      pages:
-        - page_id: Top
-          layers:
-            - F.Cu
-            - F.Silkscreen
-            - F.Mask
-            - Edge.Cuts
-        - page_id: Bottom
-          layers:
-            - B.Cu
-            - B.Silkscreen
-            - B.Mask
-            - Edge.Cuts
-
   - name: diff
     comment: 'Interactive schematic/PCB diff across recent commits'
     type: kiri
     dir: diff
     options:
       max_commits: 15
-
-  - name: viewer_index
-    comment: 'Browsable index tying the above together'
-    type: navigate_results
-    options:
-      link_from_root: 'index.html'

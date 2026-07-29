@@ -28,7 +28,10 @@ jobs:
         with:
           fetch-depth: 0 # full history — KiRi's diff viewer needs to see past commits
 
-      - name: Generate schematic/PCB viewer + diff (KiBot)
+      - name: Stage KiCad files for the live KiCanvas viewer
+        run: ./scripts/stage-hardware-viewer.sh
+
+      - name: Generate schematic/PCB diff viewer (KiBot/KiRi)
         uses: INTI-CMNB/KiBot@v2_k10
         with:
           config: kibot.yaml
