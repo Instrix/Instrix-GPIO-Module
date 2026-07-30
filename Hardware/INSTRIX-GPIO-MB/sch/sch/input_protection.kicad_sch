@@ -1632,6 +1632,15 @@
 		(uuid "3b47bda7-ace3-48c0-ac1f-265f40a2f795")
 	)
 	(bus_entry
+		(at 198.12 77.47)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cfbe9d9-bdd3-4910-89a8-fce6ae4c735a")
+	)
+	(bus_entry
 		(at 39.37 143.51)
 		(size 2.54 2.54)
 		(stroke
@@ -1693,15 +1702,6 @@
 			(type default)
 		)
 		(uuid "7dec2bc8-a6df-4e0b-b240-b725ba1dabca")
-	)
-	(bus_entry
-		(at 198.12 77.47)
-		(size -2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94f87070-f78c-44a4-bd82-bb41c4ba144f")
 	)
 	(bus_entry
 		(at 198.12 127)
@@ -1917,16 +1917,6 @@
 			(type default)
 		)
 		(uuid "1a7202f9-dbea-427d-a317-6e0cb2c73051")
-	)
-	(wire
-		(pts
-			(xy 172.72 80.01) (xy 195.58 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b8e805f-bf37-420d-bff8-e17f8c4b5169")
 	)
 	(wire
 		(pts
@@ -2637,6 +2627,16 @@
 			(type default)
 		)
 		(uuid "9258648d-ed2f-4cc7-9081-9054e96740ac")
+	)
+	(wire
+		(pts
+			(xy 172.72 80.01) (xy 195.58 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94881c3e-af53-4d3f-83b9-cb4d17001e75")
 	)
 	(wire
 		(pts
@@ -3548,6 +3548,16 @@
 		)
 		(uuid "de6ba2e6-a7b5-400d-b2b4-53fcf560a470")
 	)
+	(label "CH_OUTPUT_2"
+		(at 181.61 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4d2b615-ef0b-423a-86c1-0c5a1d95bdd5")
+	)
 	(label "BANK_VOLTAGE"
 		(at 91.44 67.31 0)
 		(effects
@@ -3577,16 +3587,6 @@
 			(justify left bottom)
 		)
 		(uuid "f0629607-4946-4061-9cdb-752315f5f339")
-	)
-	(label "CH_OUTPUT_2"
-		(at 181.61 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f2814d7d-8658-43a4-a931-1b845068a44b")
 	)
 	(label "CH_INPUT_0"
 		(at 55.88 46.99 180)

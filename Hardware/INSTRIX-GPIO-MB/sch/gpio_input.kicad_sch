@@ -5402,7 +5402,7 @@
 		)
 		(uuid "89bd024d-4915-4517-b64a-2cbdb3477b2a")
 	)
-	(label "LVL_INPUT_BK2_3"
+	(label "LVL_INPUT_BK2_2"
 		(at 125.73 49.53 0)
 		(effects
 			(font

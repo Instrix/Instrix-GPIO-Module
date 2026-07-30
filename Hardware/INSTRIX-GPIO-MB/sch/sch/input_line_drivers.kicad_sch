@@ -4433,7 +4433,7 @@
 		)
 		(uuid "079d581e-af18-4a54-890d-ea730071477e")
 	)
-	(label "PULLDOWN_EN_0"
+	(label "PULLDOWN_EN_1"
 		(at 40.64 118.11 0)
 		(effects
 			(font
@@ -4473,7 +4473,7 @@
 		)
 		(uuid "2c990dbe-5b9e-4738-85a4-d5f2795322b9")
 	)
-	(label "ANALOG_IN_0"
+	(label "ANALOG_IN_6"
 		(at 171.45 160.02 180)
 		(effects
 			(font
@@ -4483,7 +4483,7 @@
 		)
 		(uuid "2c9a0036-b92a-49c2-9123-a4b03a9484d5")
 	)
-	(label "ANALOG_IN_0"
+	(label "ANALOG_IN_2"
 		(at 40.64 160.02 0)
 		(effects
 			(font
@@ -4493,7 +4493,7 @@
 		)
 		(uuid "2e056ee5-33a0-4f33-a053-e31735f2d808")
 	)
-	(label "PULLDOWN_EN_0"
+	(label "PULLDOWN_EN_5"
 		(at 171.45 118.11 180)
 		(effects
 			(font
@@ -4513,7 +4513,7 @@
 		)
 		(uuid "3a6d61bd-4336-426a-9665-50cb69df46bc")
 	)
-	(label "ANALOG_IN_0"
+	(label "ANALOG_IN_4"
 		(at 171.45 50.8 180)
 		(effects
 			(font
@@ -4543,7 +4543,7 @@
 		)
 		(uuid "41508335-71b6-4610-8e72-1a391d33d1d1")
 	)
-	(label "PULLDOWN_EN_0"
+	(label "PULLDOWN_EN_4"
 		(at 171.45 63.5 180)
 		(effects
 			(font
@@ -4573,7 +4573,7 @@
 		)
 		(uuid "4e3bba85-84e4-4730-b2de-3f0f737dcd1b")
 	)
-	(label "PULLDOWN_EN_0"
+	(label "PULLDOWN_EN_6"
 		(at 171.45 172.72 180)
 		(effects
 			(font
@@ -4583,7 +4583,7 @@
 		)
 		(uuid "540df82e-db35-4873-a754-1b72f62e8709")
 	)
-	(label "PULLDOWN_EN_0"
+	(label "PULLDOWN_EN_7"
 		(at 171.45 227.33 180)
 		(effects
 			(font
@@ -4613,7 +4613,7 @@
 		)
 		(uuid "69734030-f700-4e5e-9463-a1886ab13d9f")
 	)
-	(label "PULLUP_EN_0"
+	(label "PULLUP_EN_7"
 		(at 171.45 199.39 180)
 		(effects
 			(font
@@ -4683,7 +4683,7 @@
 		)
 		(uuid "9c94b5a2-6e8f-4493-a66c-03e50672f0d4")
 	)
-	(label "PULLUP_EN_0"
+	(label "PULLUP_EN_2"
 		(at 40.64 144.78 0)
 		(effects
 			(font
@@ -4693,7 +4693,7 @@
 		)
 		(uuid "9ff8637c-2435-4b9c-a174-0978b3a6c222")
 	)
-	(label "PULLDOWN_EN_0"
+	(label "PULLDOWN_EN_3"
 		(at 40.64 227.33 0)
 		(effects
 			(font
@@ -4703,7 +4703,7 @@
 		)
 		(uuid "a528698a-5bb4-459f-b31d-4798c4f7e32d")
 	)
-	(label "PULLDOWN_EN_0"
+	(label "PULLDOWN_EN_2"
 		(at 40.64 172.72 0)
 		(effects
 			(font
@@ -4713,7 +4713,7 @@
 		)
 		(uuid "a81e324d-eb53-4262-b395-e4a6b61d3030")
 	)
-	(label "PULLUP_EN_0"
+	(label "PULLUP_EN_4"
 		(at 171.45 35.56 180)
 		(effects
 			(font
@@ -4733,7 +4733,7 @@
 		)
 		(uuid "b613f32b-fd89-40ad-8eef-2ac1e04de4d7")
 	)
-	(label "ANALOG_IN_0"
+	(label "ANALOG_IN_1"
 		(at 40.64 105.41 0)
 		(effects
 			(font
@@ -4763,7 +4763,7 @@
 		)
 		(uuid "c14faa48-d986-4358-9512-7364c9652118")
 	)
-	(label "PULLUP_EN_0"
+	(label "PULLUP_EN_1"
 		(at 40.64 90.17 0)
 		(effects
 			(font
@@ -4813,7 +4813,7 @@
 		)
 		(uuid "d3b6d1a6-3b61-4b6c-95cd-6bfffcc7c974")
 	)
-	(label "ANALOG_IN_0"
+	(label "ANALOG_IN_7"
 		(at 171.45 214.63 180)
 		(effects
 			(font
@@ -4823,7 +4823,7 @@
 		)
 		(uuid "e5153d27-af77-4ac6-b79d-af29608879fd")
 	)
-	(label "PULLUP_EN_0"
+	(label "PULLUP_EN_6"
 		(at 171.45 144.78 180)
 		(effects
 			(font
@@ -4833,7 +4833,7 @@
 		)
 		(uuid "e98c0de4-9c0c-446d-8823-0958de141ec9")
 	)
-	(label "PULLUP_EN_0"
+	(label "PULLUP_EN_3"
 		(at 40.64 199.39 0)
 		(effects
 			(font
@@ -4843,7 +4843,7 @@
 		)
 		(uuid "ee05ae4c-d3f9-440c-b1ec-8859e1977a1e")
 	)
-	(label "ANALOG_IN_0"
+	(label "ANALOG_IN_3"
 		(at 40.64 214.63 0)
 		(effects
 			(font
@@ -4863,7 +4863,7 @@
 		)
 		(uuid "f2b22e04-84dd-45f5-9019-8be3a70f9365")
 	)
-	(label "ANALOG_IN_0"
+	(label "ANALOG_IN_5"
 		(at 171.45 105.41 180)
 		(effects
 			(font
@@ -4873,7 +4873,7 @@
 		)
 		(uuid "f5db9b0c-a383-42cf-8cea-aeab5456ab35")
 	)
-	(label "PULLUP_EN_0"
+	(label "PULLUP_EN_5"
 		(at 171.45 90.17 180)
 		(effects
 			(font
