@@ -3853,7 +3853,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ5.0A"
+		(property "Value" "SMAJ5.0A"
 			(at 71.12 102.5524 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3864,7 +3864,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Instrix_Diode:SMB_L4.6-W3.6-LS5.3-RD"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 68.58 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3897,7 +3897,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C83333"
+		(property "LCSC" "C83329"
 			(at 68.58 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -3908,7 +3908,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "SMBJ5.0A"
+		(property "MANUFACTURER_PART_NUMBER" "SMAJ5.0A"
 			(at 68.58 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -4080,7 +4080,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 60.96 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4123,7 +4123,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+		(property "MANUFACTURER_PART_NUMBER" "RC0603FR-071KL"
 			(at 60.96 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4134,7 +4134,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106235"
+		(property "LCSC" "C22548"
 			(at 60.96 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4698,7 +4698,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 60.96 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4741,7 +4741,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+		(property "MANUFACTURER_PART_NUMBER" "RC0603FR-071KL"
 			(at 60.96 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4752,7 +4752,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106235"
+		(property "LCSC" "C22548"
 			(at 60.96 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5214,7 +5214,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ5.0A"
+		(property "Value" "SMAJ5.0A"
 			(at 71.12 152.0824 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5225,7 +5225,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Instrix_Diode:SMB_L4.6-W3.6-LS5.3-RD"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 68.58 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -5258,7 +5258,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C83333"
+		(property "LCSC" "C83329"
 			(at 68.58 151.13 90)
 			(hide yes)
 			(show_name no)
@@ -5269,7 +5269,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "SMBJ5.0A"
+		(property "MANUFACTURER_PART_NUMBER" "SMAJ5.0A"
 			(at 68.58 151.13 90)
 			(hide yes)
 			(show_name no)
@@ -5415,7 +5415,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 60.96 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5458,7 +5458,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+		(property "MANUFACTURER_PART_NUMBER" "RC0603FR-071KL"
 			(at 60.96 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5469,7 +5469,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106235"
+		(property "LCSC" "C22548"
 			(at 60.96 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5522,7 +5522,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ5.0A"
+		(property "Value" "SMAJ5.0A"
 			(at 71.12 168.5924 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5533,7 +5533,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Instrix_Diode:SMB_L4.6-W3.6-LS5.3-RD"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 68.58 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -5566,7 +5566,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C83333"
+		(property "LCSC" "C83329"
 			(at 68.58 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -5577,7 +5577,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "SMBJ5.0A"
+		(property "MANUFACTURER_PART_NUMBER" "SMAJ5.0A"
 			(at 68.58 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -6057,7 +6057,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ5.0A"
+		(property "Value" "SMAJ5.0A"
 			(at 71.12 86.0424 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6068,7 +6068,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Instrix_Diode:SMB_L4.6-W3.6-LS5.3-RD"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 68.58 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6101,7 +6101,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C83333"
+		(property "LCSC" "C83329"
 			(at 68.58 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -6112,7 +6112,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "SMBJ5.0A"
+		(property "MANUFACTURER_PART_NUMBER" "SMAJ5.0A"
 			(at 68.58 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -6721,7 +6721,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ5.0A"
+		(property "Value" "SMAJ5.0A"
 			(at 71.12 135.5724 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6732,7 +6732,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Instrix_Diode:SMB_L4.6-W3.6-LS5.3-RD"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 68.58 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -6765,7 +6765,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C83333"
+		(property "LCSC" "C83329"
 			(at 68.58 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -6776,7 +6776,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "SMBJ5.0A"
+		(property "MANUFACTURER_PART_NUMBER" "SMAJ5.0A"
 			(at 68.58 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -7589,7 +7589,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 60.96 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -7632,7 +7632,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+		(property "MANUFACTURER_PART_NUMBER" "RC0603FR-071KL"
 			(at 60.96 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -7643,7 +7643,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106235"
+		(property "LCSC" "C22548"
 			(at 60.96 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -8195,7 +8195,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 60.96 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -8238,7 +8238,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+		(property "MANUFACTURER_PART_NUMBER" "RC0603FR-071KL"
 			(at 60.96 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -8249,7 +8249,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106235"
+		(property "LCSC" "C22548"
 			(at 60.96 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -8419,7 +8419,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ5.0A"
+		(property "Value" "SMAJ5.0A"
 			(at 71.12 69.5324 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8430,7 +8430,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Instrix_Diode:SMB_L4.6-W3.6-LS5.3-RD"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 68.58 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8463,7 +8463,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C83333"
+		(property "LCSC" "C83329"
 			(at 68.58 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -8474,7 +8474,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "SMBJ5.0A"
+		(property "MANUFACTURER_PART_NUMBER" "SMAJ5.0A"
 			(at 68.58 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -8840,7 +8840,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ5.0A"
+		(property "Value" "SMAJ5.0A"
 			(at 71.12 53.0224 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8851,7 +8851,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Instrix_Diode:SMB_L4.6-W3.6-LS5.3-RD"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 68.58 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8884,7 +8884,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C83333"
+		(property "LCSC" "C83329"
 			(at 68.58 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -8895,7 +8895,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "SMBJ5.0A"
+		(property "MANUFACTURER_PART_NUMBER" "SMAJ5.0A"
 			(at 68.58 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -9184,7 +9184,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 60.96 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9227,7 +9227,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+		(property "MANUFACTURER_PART_NUMBER" "RC0603FR-071KL"
 			(at 60.96 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9238,7 +9238,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106235"
+		(property "LCSC" "C22548"
 			(at 60.96 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9773,7 +9773,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 60.96 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9816,7 +9816,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+		(property "MANUFACTURER_PART_NUMBER" "RC0603FR-071KL"
 			(at 60.96 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9827,7 +9827,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106235"
+		(property "LCSC" "C22548"
 			(at 60.96 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9962,7 +9962,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ5.0A"
+		(property "Value" "SMAJ5.0A"
 			(at 71.12 119.0624 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9973,7 +9973,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Instrix_Diode:SMB_L4.6-W3.6-LS5.3-RD"
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 68.58 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10006,7 +10006,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C83333"
+		(property "LCSC" "C83329"
 			(at 68.58 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -10017,7 +10017,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "SMBJ5.0A"
+		(property "MANUFACTURER_PART_NUMBER" "SMAJ5.0A"
 			(at 68.58 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -10482,7 +10482,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 60.96 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10525,7 +10525,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "RC0402FR-071KL"
+		(property "MANUFACTURER_PART_NUMBER" "RC0603FR-071KL"
 			(at 60.96 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10536,7 +10536,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106235"
+		(property "LCSC" "C22548"
 			(at 60.96 146.05 0)
 			(hide yes)
 			(show_name no)
