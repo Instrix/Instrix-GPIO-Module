@@ -3807,6 +3807,12 @@
 		(uuid "3ac1326d-a721-450f-8f14-0c2984183de9")
 	)
 	(junction
+		(at 181.61 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "415abb58-7175-4aa6-9b1c-134fb181facd")
+	)
+	(junction
 		(at 165.1 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3841,6 +3847,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "59aae1bc-0255-475a-981d-4c50cf177115")
+	)
+	(junction
+		(at 181.61 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "600d81b3-2694-41be-aab1-923e2808da2b")
 	)
 	(junction
 		(at 165.1 71.12)
@@ -4094,6 +4106,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 135.89) (xy 194.31 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c8b7e83-c32b-4335-88f6-2ff6dba5939f")
+	)
+	(wire
+		(pts
 			(xy 135.89 135.89) (xy 142.24 135.89)
 		)
 		(stroke
@@ -4244,6 +4266,16 @@
 	)
 	(wire
 		(pts
+			(xy 181.61 135.89) (xy 194.31 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b717e01-bc22-4be0-b17d-70cf1a730e17")
+	)
+	(wire
+		(pts
 			(xy 228.6 82.55) (xy 228.6 85.09)
 		)
 		(stroke
@@ -4311,6 +4343,16 @@
 			(type default)
 		)
 		(uuid "49a3b20d-8f88-4c8b-902a-476a6db5908b")
+	)
+	(wire
+		(pts
+			(xy 194.31 143.51) (xy 194.31 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b62a2e0-bb2d-44dc-9b02-dd70cdf39315")
 	)
 	(wire
 		(pts
@@ -4741,6 +4783,16 @@
 			(type default)
 		)
 		(uuid "b25c8f0d-a569-49f1-a3d8-094d56ab1da7")
+	)
+	(wire
+		(pts
+			(xy 181.61 146.05) (xy 194.31 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b44c6089-ef2c-4bf5-90f5-1826d1cc3efb")
 	)
 	(wire
 		(pts
@@ -5413,6 +5465,119 @@
 			(project "INSTRIX-GPIO-MB"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0ca4d162-9678-4e40-b07f-92c54649ac48/ea063928-bca3-4b0e-8b8e-34815b06934a"
 					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 194.31 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "14c192a3-1d45-4f5c-9f8f-2265e42b3d0f")
+		(property "Reference" "C82"
+			(at 198.12 139.6999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 198.12 141.7319 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 194.31 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 194.31 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "6.3V"
+			(at 200.406 143.764 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER_PART_NUMBER" "04026D104KAT2A"
+			(at 194.31 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2176584"
+			(at 194.31 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4f4da80-ada0-4510-b83b-48c80669cb7d")
+		)
+		(pin "2"
+			(uuid "b6e8241e-2d14-4f58-9457-d5d2af76af14")
+		)
+		(instances
+			(project "INSTRIX-GPIO-MB"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0ca4d162-9678-4e40-b07f-92c54649ac48/ea063928-bca3-4b0e-8b8e-34815b06934a"
+					(reference "C82")
 					(unit 1)
 				)
 			)
