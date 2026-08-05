@@ -3489,20 +3489,12 @@
 		(uuid "0b9e7223-d863-4e64-bb2a-da1115273149")
 	)
 	(no_connect
-		(at 49.53 97.79)
-		(uuid "0e844025-aa33-4535-81f5-3981d77f96a2")
-	)
-	(no_connect
 		(at 110.49 92.71)
 		(uuid "1a8eab24-dfb7-4055-8cb0-c0385c47a637")
 	)
 	(no_connect
 		(at 49.53 67.31)
 		(uuid "1b9cf3a7-4d17-4661-8aac-4583b7ee1cf8")
-	)
-	(no_connect
-		(at 49.53 95.25)
-		(uuid "1e675d00-6f96-4a17-b30f-23622870e2c8")
 	)
 	(no_connect
 		(at 171.45 97.79)
@@ -4666,6 +4658,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 97.79) (xy 63.5 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "746c681b-9e87-4252-ba8c-07f2d2776dd5")
+	)
+	(wire
+		(pts
 			(xy 49.53 130.81) (xy 68.58 130.81)
 		)
 		(stroke
@@ -5146,6 +5148,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 95.25) (xy 63.5 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd3089e8-8763-43a6-a877-37f074841e0e")
+	)
+	(wire
+		(pts
 			(xy 49.53 135.89) (xy 68.58 135.89)
 		)
 		(stroke
@@ -5528,6 +5540,16 @@
 		)
 		(uuid "05df7562-108c-4dbd-8b81-03421c73d8da")
 	)
+	(label "LED0_CTL"
+		(at 63.5 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "05f1bd4a-3e1c-4280-a341-721b52880dc3")
+	)
 	(label "BK2_PWR_EN_1V8"
 		(at 187.96 87.63 180)
 		(effects
@@ -5637,6 +5659,16 @@
 			(justify left bottom)
 		)
 		(uuid "25e34dd9-52b3-42b7-8d42-5f7cf3a21711")
+	)
+	(label "LED1_CTL"
+		(at 63.5 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2b4fc528-b926-4cbf-aef9-bb0006e68a23")
 	)
 	(label "ETH{ETH_100B_T}"
 		(at 144.78 163.83 180)

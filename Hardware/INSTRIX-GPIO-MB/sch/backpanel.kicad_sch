@@ -4011,6 +4011,26 @@
 		)
 		(uuid "fc3f6b53-b94d-438b-9273-baa5933e9f3d")
 	)
+	(text_box "Notes about controlled impedance:\n- Using 6 layer JLC06161H-3313 JLC stackup\n- For non-coplanar diff pair, 100ohm is 0.1191mm width/0.1999 spacing"
+		(exclude_from_sim no)
+		(at 17.78 175.26 0)
+		(size 137.16 17.78)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b12b14e5-9e41-4f20-b5d7-5d44d859cffa")
+	)
 	(text_box "Harting 09031326921 - DIN 41612 Type C, 32-pos (2 row: a / c), 2.54mm pitch\n=============================================================================\nPin   Signal              | Pin   Signal\n-----------------------------------------------------------------------------\na1    ETH_TXP             | c1    ETH_TXN\na2    GND (shield)        | c2    GND (shield)\na3    ETH_RXP             | c3    ETH_RXN\na4    GND (shield)        | c4    GND (shield)\na5    REF_CLK (10MHz)     | c5    SYNC_TRIG (open-drain)\na6    RESET_N             | c6    MODULE_PRESENT\na7    SWDIO               | c7    SWCLK\na8    NC (spare)          | c8    NC (spare)\na9    +RAIL               | c9    +RAIL\na10   +RAIL               | c10   PWR_GND\na11   PWR_GND             | c11   PWR_GND\na12   NC (spare)          | c12   NC (spare)\na13   GND (fill)          | c13   GND (fill)\na14   GND (fill)          | c14   GND (fill)\na15   GND (fill)          | c15   GND (fill)\na16   GND (fill)          | c16   GND (fill)\n=============================================================================\nUsed: 22/32 pins | Spare: 4 | Ground fill: 6 (+8 shield/PWR_GND already counted)"
 		(exclude_from_sim no)
 		(at 304.8 82.55 0)
