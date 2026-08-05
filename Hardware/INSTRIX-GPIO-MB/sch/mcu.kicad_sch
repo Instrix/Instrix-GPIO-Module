@@ -5928,7 +5928,7 @@
 		)
 		(uuid "6ab3c7f9-d01c-4d92-8388-a7d0756aec98")
 	)
-	(label "LED1_CTL"
+	(label "LED0_CTL"
 		(at 134.62 148.59 0)
 		(effects
 			(font
