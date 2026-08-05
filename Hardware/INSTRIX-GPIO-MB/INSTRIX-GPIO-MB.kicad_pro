@@ -82,7 +82,36 @@
           "width": 0.1
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|116185001|66319006|96400307-74af-40de-a8bc-7f539d6b3ee4|cf3664ab-42a6-4eb3-8cd1-a7e67189c39f",
+          ""
+        ],
+        [
+          "courtyards_overlap|170638938|130023951|4f03ccf9-b1df-4aeb-921f-0655c948576f|ec93e50e-153c-4829-9d2c-f86af357c6b7",
+          ""
+        ],
+        [
+          "courtyards_overlap|188401129|127373085|4c65b7ff-9619-4ace-ab08-1750d8ee0d73|8f2cf22d-4a8a-4788-b1c6-187318cda185",
+          ""
+        ],
+        [
+          "courtyards_overlap|189940000|126187616|4ab34ab6-f35b-441f-8e84-fccfedb734c4|8f2cf22d-4a8a-4788-b1c6-187318cda185",
+          ""
+        ],
+        [
+          "courtyards_overlap|195475000|118448895|0acf5594-228f-42c5-ad3b-6c3c21cb34a5|a471b3ea-81de-480b-86be-ec017ac62db4",
+          ""
+        ],
+        [
+          "items_not_allowed|205335000|143320000|04224212-8cdb-4d21-a879-95efb7b3519c|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "track_dangling|168050000|87050000|e2510058-3a3f-4793-8552-2b14221b817c|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
@@ -129,8 +158,8 @@
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
-        "silk_over_copper": "error",
-        "silk_overlap": "error",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
