@@ -6127,7 +6127,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -6262,7 +6262,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "LM4132CMF-2.0/NOPB"
+		(property "MANUFACTURER_PART_NUMBER" "LM4132CMF-3.3/NOPB"
 			(at 72.39 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -6273,7 +6273,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1876768"
+		(property "LCSC" "C2157223"
 			(at 72.39 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9270,7 +9270,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)

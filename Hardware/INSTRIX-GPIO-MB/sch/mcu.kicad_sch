@@ -4258,16 +4258,6 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 38.1) (xy 223.52 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39a263b2-c323-41b9-999b-503387687c9a")
-	)
-	(wire
-		(pts
 			(xy 137.16 49.53) (xy 156.21 49.53)
 		)
 		(stroke
@@ -4495,6 +4485,16 @@
 			(type default)
 		)
 		(uuid "5bd8e2e1-a724-42cf-8924-e8e11e2edad1")
+	)
+	(wire
+		(pts
+			(xy 223.52 40.64) (xy 236.22 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e2c7471-1ee2-4fa5-8589-1bfdcda41d00")
 	)
 	(wire
 		(pts
@@ -4805,16 +4805,6 @@
 			(type default)
 		)
 		(uuid "904f494b-798c-430b-923b-809660e031be")
-	)
-	(wire
-		(pts
-			(xy 236.22 40.64) (xy 223.52 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93112c86-2585-413f-b494-ee0663207526")
 	)
 	(wire
 		(pts
@@ -5215,6 +5205,16 @@
 			(type default)
 		)
 		(uuid "f2c23108-564d-4231-9016-53e009ec7564")
+	)
+	(wire
+		(pts
+			(xy 223.52 38.1) (xy 236.22 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5165b8a-e574-499d-bc65-ef6de69ad906")
 	)
 	(bus
 		(pts
@@ -7105,6 +7105,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C18212666"
+			(at 196.85 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "5fba1559-50cf-4efe-9383-393494621282")
 		)
@@ -7712,7 +7723,8 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x05_Odd_Even")
-		(at 241.3 40.64 0)
+		(at 243.84 40.64 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7720,7 +7732,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3cef081f-71d6-45e0-96a4-ba904d2480e9")
 		(property "Reference" "J2"
 			(at 242.57 29.21 0)
@@ -7743,7 +7754,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical"
-			(at 241.3 40.64 0)
+			(at 243.84 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7754,7 +7765,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 40.64 0)
+			(at 243.84 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7765,7 +7776,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 241.3 40.64 0)
+			(at 243.84 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7776,7 +7787,7 @@
 			)
 		)
 		(property "MANUFACTURER_PART_NUMBER" "PM254V-12-10P-H85"
-			(at 241.3 40.64 0)
+			(at 243.84 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7787,7 +7798,7 @@
 			)
 		)
 		(property "LCSC" "C492399"
-			(at 241.3 40.64 0)
+			(at 243.84 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8525,6 +8536,17 @@
 			)
 		)
 		(property "MANUFACTURER_PART_NUMBER" "BSS138LT1G"
+			(at 160.02 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C18212666"
 			(at 160.02 148.59 0)
 			(hide yes)
 			(show_name no)
